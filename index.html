@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SKOV Technologies — разработка сайтов, Telegram-ботов и ботов для MAX в Ижевске</title>
-  <meta name="description" content="SKOV Technologies — Ижевск (возможна личная встреча) • Работаем по всей РФ. Создаём сайты под ключ за 16 900 ₽ и ботов для Telegram и MAX от 6 900 ₽ без ежемесячной абонентки." />
-  <meta name="keywords" content="SKOV, SKOV Technologies, создание сайтов Ижевск, разработка Telegram ботов, бот для мессенджера MAX, веб-приложения под ключ" />
+  <title>SKOV Technologies — сайты, боты для Telegram и MAX в Ижевске</title>
+  <meta name="description" content="SKOV Technologies — Ижевск (возможна личная встреча) • Работаем по всей РФ. Сайты для бизнеса за 16 900 ₽, боты для Telegram и MAX от 6 900 ₽, 0 ₽/мес за платформу." />
+  <meta name="keywords" content="SKOV Technologies, создание сайтов Ижевск, Telegram бот на заказ, бот для мессенджера MAX, веб-приложения" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://skovtech.ru/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="SKOV Technologies" />
-  <meta property="og:title" content="SKOV Technologies — разработка сайтов и ботов для Telegram и MAX" />
-  <meta property="og:description" content="Ижевск (возможна личная встреча) • Работаем по всей РФ. Сайты под ключ за 16 900 ₽, боты от 6 900 ₽, 0 ₽/мес абонентки." />
+  <meta property="og:title" content="SKOV Technologies — сайты и боты для Telegram и MAX" />
+  <meta property="og:description" content="Ижевск (возможна личная встреча) • Работаем по всей РФ. Сайты за 16 900 ₽, боты от 6 900 ₽, 0 ₽/мес за платформу." />
   <meta property="og:url" content="https://skovtech.ru/" />
   <meta property="og:image" content="https://skovtech.ru/logo.png" />
 
@@ -27,7 +27,6 @@
       color: #F4F4F5;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
     }
     .h-title {
       letter-spacing: -0.03em;
@@ -93,8 +92,8 @@
 
   <header class="sticky top-0 z-40 border-b border-white/[0.08] bg-[#050505]/95">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
-      <a href="index.html" class="flex items-center gap-3 shrink-0">
-        <img src="logo.png" alt="SKOV" class="h-9 w-auto object-contain mix-blend-lighten">
+      <a href="index.html" class="flex items-center gap-3 shrink-0 min-w-0">
+        <img src="logo.png" alt="Логотип SKOV Technologies" class="h-9 w-auto object-contain mix-blend-lighten">
         <div class="leading-none">
           <div class="flex items-center gap-1.5 font-bold text-lg sm:text-xl tracking-wider text-white">
             <span>SKOV</span>
@@ -104,7 +103,7 @@
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400" aria-label="Основная навигация">
         <a href="index.html" class="text-white font-medium">Главная</a>
         <a href="#live-projects" class="hover:text-white">Кейсы</a>
         <a href="services.html" class="hover:text-white">Услуги и цены</a>
@@ -115,7 +114,7 @@
       <div class="flex items-center gap-2.5 sm:gap-4 shrink-0">
         <a href="tel:+79124446783" class="hidden lg:inline text-sm text-zinc-300 hover:text-white whitespace-nowrap">+7 (912) 444-67-83</a>
         <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="btn-main px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap">Telegram</a>
-        <button id="menu-btn" aria-label="Меню" class="md:hidden p-2 rounded-xl border border-white/10 text-zinc-300">
+        <button type="button" id="menu-btn" aria-label="Открыть меню" aria-expanded="false" class="md:hidden p-2 rounded-xl border border-white/10 text-zinc-300">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
@@ -123,13 +122,13 @@
 
     <div id="mobile-nav" class="hidden md:hidden border-t border-white/[0.08] bg-[#09090B] px-4 py-4 space-y-2 text-sm">
       <a href="index.html" class="block py-2 text-white font-medium">Главная</a>
-      <a href="#live-projects" class="block py-2 text-zinc-400">Реальные проекты</a>
-      <a href="services.html" class="block py-2 text-zinc-400">Услуги и цены</a>
-      <a href="#comparison" class="block py-2 text-zinc-400">Свой сайт vs Конструктор</a>
-      <a href="#contacts" class="block py-2 text-zinc-400">Контакты</a>
+      <a href="#live-projects" class="block py-2 text-zinc-400 hover:text-white">Реальные проекты</a>
+      <a href="services.html" class="block py-2 text-zinc-400 hover:text-white">Услуги и цены</a>
+      <a href="#comparison" class="block py-2 text-zinc-400 hover:text-white">Свой сайт vs Конструктор</a>
+      <a href="#contacts" class="block py-2 text-zinc-400 hover:text-white">Контакты</a>
       <div class="pt-3 border-t border-white/10 space-y-2 text-xs">
         <div class="text-zinc-300">Ижевск (возможна личная встреча) • Работаем по всей РФ</div>
-        <div class="flex items-center justify-between pt-1">
+        <div class="flex items-center justify-between gap-2 pt-1">
           <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="text-white font-semibold">@skov_tech</a>
           <a href="tel:+79124446783" class="text-zinc-300 whitespace-nowrap">+7 (912) 444-67-83</a>
         </div>
@@ -138,18 +137,18 @@
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- ПЕРВЫЙ ЭКРАН -->
     <section class="py-14 sm:py-24 border-b border-white/[0.06]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-3xl">
           <p class="text-xs font-semibold tracking-[0.16em] text-zinc-300 uppercase mb-4">
             Ижевск (возможна личная встреча) • Работаем по всей РФ
           </p>
-          <h1 class="h-title font-bold text-3xl sm:text-5xl lg:text-6xl leading-[1.08] mb-5">
+          <h1 class="h-title font-bold text-3xl sm:text-5xl lg:text-6xl leading-[1.08] mb-5 break-words">
             Сайты под ключ и боты для заявок и записи без абонентки
           </h1>
           <p class="text-base sm:text-xl text-zinc-400 leading-relaxed mb-8 max-w-2xl">
-            Запускаем сайты с панелью управления контентом и ботов для Telegram и мессенджера MAX за 2–4 дня. Мобильная адаптация, заявки в Telegram и 0 ₽/мес за платформу.
+            Разрабатываем сайты с панелью управления контентом (запуск за 3–4 дня, 16 900 ₽) и ботов для Telegram и мессенджера MAX (от 6 900 ₽, 2–3 дня). Адаптив под смартфон, приём заявок в Telegram и 0 ₽/мес за платформу.
           </p>
           <div class="flex flex-col sm:flex-row gap-3.5">
             <a
@@ -160,33 +159,33 @@
             >
               Получить бесплатный макет первого экрана под ваш бизнес
             </a>
-            <a href="tel:+79124446783" class="px-6 py-4 rounded-2xl border border-white/15 hover:border-white/35 text-white font-medium text-sm sm:text-base text-center whitespace-nowrap">
-              +7 (912) 444-67-83
+            <a href="services.html" class="px-6 py-4 rounded-2xl border border-white/15 hover:border-white/35 text-white font-medium text-sm sm:text-base text-center whitespace-nowrap">
+              Рассчитать в калькуляторе →
             </a>
           </div>
           <p class="text-xs text-zinc-500 mt-3">
-            Ответим в Telegram (@skov_tech) или по телефону — покажем прототип первого экрана до оплаты.
+            0 ₽/мес за платформу при самостоятельном ведении. Внешние расходы (домен, хостинг, оплата приёма платежей или сторонние API при необходимости) оплачиваются отдельно.
           </p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-12 mt-12 sm:pt-16 sm:mt-16 border-t border-white/[0.08]">
           <div>
             <div class="font-bold text-2xl sm:text-3xl text-white">0 ₽/мес</div>
-            <p class="text-sm text-zinc-400 mt-1.5">Разовая оплата без ежемесячной подписки на конструктор.</p>
+            <p class="text-sm text-zinc-400 mt-1.5">Без ежемесячной подписки на платформу за управление контентом.</p>
           </div>
           <div>
             <div class="font-bold text-2xl sm:text-3xl text-white">2–4 дня</div>
-            <p class="text-sm text-zinc-400 mt-1.5">Быстрый запуск сайта или бота с проверкой на смартфоне.</p>
+            <p class="text-sm text-zinc-400 mt-1.5">Стандартные сроки запуска типовых ботов (2–3 дня) и сайтов (3–4 дня).</p>
           </div>
           <div>
-            <div class="font-bold text-2xl sm:text-3xl text-white">Админ-панель</div>
-            <p class="text-sm text-zinc-400 mt-1.5">Удобное управление текстами и разделами без программиста.</p>
+            <div class="font-bold text-2xl sm:text-3xl text-white">Панель контента</div>
+            <p class="text-sm text-zinc-400 mt-1.5">Правка текстов и разделов без привлечения разработчика.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- РЕШЕНИЯ И ЦЕНЫ -->
+    <!-- ТАРИФЫ -->
     <section id="pricing" class="py-16 sm:py-24 border-b border-white/[0.06]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
@@ -200,16 +199,16 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="card rounded-3xl p-7 border-white/20 flex flex-col justify-between">
             <div>
-              <div class="text-xs text-zinc-400 mb-2">Срок 3–4 дня • 0 ₽/мес абонентки</div>
+              <div class="text-xs text-zinc-400 mb-2">Срок 3–4 дня • 0 ₽/мес за платформу</div>
               <h3 class="font-bold text-xl text-white mb-3">Сайт для бизнеса и услуг под ключ</h3>
               <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-                Адаптив под смартфон, мгновенная отправка заявок в Telegram, панель управления контентом без программистов.
+                Входит: адаптив под смартфон, форма отправки заявок в Telegram и панель управления контентом. Доп. опции, домен и хостинг — по ситуации отдельно.
               </p>
             </div>
             <div>
               <div class="pt-4 border-t border-white/[0.08] flex items-baseline justify-between gap-2 mb-5">
                 <span class="font-bold text-2xl text-white whitespace-nowrap">16 900 ₽</span>
-                <span class="text-xs text-emerald-400">0 ₽/мес абонентки</span>
+                <span class="text-xs text-emerald-400">0 ₽/мес за платформу</span>
               </div>
               <a
                 href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%81%D0%B0%D0%B9%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0%20%D0%B7%D0%B0%2016%20900%20%E2%82%BD.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0."
@@ -227,13 +226,13 @@
               <div class="text-xs text-zinc-400 mb-2">Срок 2–3 дня • Telegram и MAX</div>
               <h3 class="font-bold text-xl text-white mb-3">Telegram-бот / бот для мессенджера MAX</h3>
               <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-                Приём заявок, онлайн-запись клиентов, прайс-лист 24/7 прямо в мессенджере без потери обращений.
+                Входит: базовый сценарий приёма заявок, онлайн-запись и прайс-лист 24/7. Ориентировочная цена от 6 900 ₽ зависит от ветвлений и интеграций.
               </p>
             </div>
             <div>
               <div class="pt-4 border-t border-white/[0.08] flex items-baseline justify-between gap-2 mb-5">
                 <span class="font-bold text-2xl text-white whitespace-nowrap">от 6 900 ₽</span>
-                <span class="text-xs text-zinc-400">Запуск за 2–3 дня</span>
+                <span class="text-xs text-zinc-400">Ориентировочная цена</span>
               </div>
               <a
                 href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D0%B1%D0%BE%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8%20%D0%B8%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%BE%D0%BA%20(Telegram%20/%20MAX)%20%D0%BE%D1%82%206%20900%20%E2%82%BD."
@@ -241,17 +240,17 @@
                 rel="noopener noreferrer"
                 class="block w-full py-3.5 px-4 rounded-xl border border-white/15 hover:border-white/35 text-white font-semibold text-xs sm:text-sm text-center"
               >
-                Обсудить бота в Telegram
+                Получить бесплатный макет первого экрана
               </a>
             </div>
           </div>
 
           <div class="card rounded-3xl p-7 flex flex-col justify-between">
             <div>
-              <div class="text-xs text-zinc-400 mb-2">Под задачу • Кастомная логика</div>
+              <div class="text-xs text-zinc-400 mb-2">Индивидуально • По ТЗ</div>
               <h3 class="font-bold text-xl text-white mb-3">Индивидуальные веб-приложения и сложные калькуляторы</h3>
               <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-                Интерактивные калькуляторы расчёта стоимости, каталоги, квизы и веб-сервисы под нестандартные задачи бизнеса.
+                Многопараметрические калькуляторы, каталоги, квизы и веб-инструменты под нестандартные бизнес-процессы.
               </p>
             </div>
             <div>
@@ -260,12 +259,12 @@
                 <span class="text-xs text-zinc-400">После разбора ТЗ</span>
               </div>
               <a
-                href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F/%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0."
+                href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%D0%BB%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0."
                 target="_blank"
                 rel="noopener noreferrer"
                 class="block w-full py-3.5 px-4 rounded-xl border border-white/15 hover:border-white/35 text-white font-semibold text-xs sm:text-sm text-center"
               >
-                Запросить оценку задачи
+                Получить бесплатный макет первого экрана
               </a>
             </div>
           </div>
@@ -301,7 +300,7 @@
               </h3>
 
               <p id="td-desc" class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-7">
-                Клиент выбирает услугу и свободное время со смартфона, а заявка мгновенно приходит в Telegram. Адаптивная вёрстка и быстрая навигация без лишних шагов.
+                Демо-прототип: клиент выбирает услугу и свободное время со смартфона, а заявка отправляется в Telegram. Адаптивная вёрстка под мобильные экраны.
               </p>
 
               <div class="flex flex-col sm:flex-row gap-3">
@@ -318,19 +317,26 @@
                   Открыть демо ↗
                 </a>
               </div>
+
+              <div id="td-fallback" class="hidden mt-4 p-3.5 rounded-xl bg-white/[0.03] border border-white/10 text-xs text-zinc-300 flex flex-wrap items-center justify-between gap-2">
+                <span>Демо загружается дольше обычного или открывается в отдельном окне.</span>
+                <a id="td-fallback-link" href="https://beauty.skovtech.ru/" target="_blank" rel="noopener noreferrer" class="underline text-white font-medium">
+                  Открыть в новой вкладке ↗
+                </a>
+              </div>
             </div>
           </div>
 
-          <div class="lg:col-span-6 flex flex-col items-center">
+          <div class="lg:col-span-6 flex flex-col items-center w-full">
             <div class="iphone-frame">
               <div class="iphone-island"></div>
-              <div id="iphone-loader" class="hidden absolute inset-0 z-10 bg-[#09090B]/90 flex flex-col items-center justify-center gap-3">
+              <div id="iphone-loader" class="hidden absolute inset-0 z-10 bg-[#09090B]/90 flex flex-col items-center justify-center gap-3 px-4 text-center">
                 <div class="spinner"></div>
-                <span class="text-xs text-zinc-400">Загружаем демо...</span>
+                <span class="text-xs text-zinc-400">Загружаем демо-прототип...</span>
               </div>
-              <iframe id="iphone-iframe" src="https://beauty.skovtech.ru/" title="Демо-прототип SKOV TECHNOLOGIES" class="w-full h-full border-0 bg-[#050505]" loading="lazy"></iframe>
+              <iframe id="iphone-iframe" src="https://beauty.skovtech.ru/" title="Интерактивный демо-прототип SKOV TECHNOLOGIES" class="w-full h-full border-0 bg-[#050505]" loading="lazy"></iframe>
             </div>
-            <p class="text-xs text-zinc-400 text-center mt-4">Покликайте прямо внутри экрана — это интерактивные прототипы</p>
+            <p class="text-xs text-zinc-400 text-center mt-4">Демо-прототип для ознакомления с интерфейсом на экране смартфона</p>
           </div>
         </div>
       </div>
@@ -340,21 +346,25 @@
     <section id="live-projects" class="py-16 sm:py-24 border-b border-white/[0.06]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="mb-10">
-          <p class="text-xs font-semibold tracking-[0.16em] text-zinc-500 uppercase mb-2">Живые кейсы клиентов</p>
+          <p class="text-xs font-semibold tracking-[0.16em] text-zinc-500 uppercase mb-2">Продакшн</p>
           <h2 class="h-title font-bold text-2xl sm:text-4xl">Реальные запущенные проекты</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="card rounded-3xl p-7 flex flex-col justify-between">
             <div>
-              <div class="text-xs text-zinc-400 mb-2">Ижевск • Запуск за 3 дня</div>
+              <!-- Слот для реального скриншота сайта и панели управления svetlanasokovikova.ru -->
+              <div class="mb-5 rounded-2xl border border-dashed border-white/15 bg-[#070709] p-4 text-xs text-zinc-500">
+                Скриншот сайта и панели управления: добавьте реальный кадр <code class="text-zinc-300">svetlanasokovikova.ru</code>
+              </div>
+              <div class="text-xs text-zinc-400 mb-2">Запуск за 3 дня • Ижевск</div>
               <h3 class="font-bold text-xl text-white mb-3">Сайт практикующего психолога и медиатора (Ижевск)</h3>
               <p class="text-sm text-zinc-400 leading-relaxed mb-6">
                 Запуск за 3 дня. Чистый адаптивный дизайн, встроенная панель управления для самостоятельной правки текстов и статей без программистов, SEO-разметка под Яндекс.
               </p>
             </div>
             <div class="pt-4 border-t border-white/[0.08] flex items-center justify-between gap-3">
-              <span class="text-xs font-mono text-zinc-400 truncate">svetlanasokovikova.ru</span>
+              <span class="text-xs font-mono text-zinc-400 truncate">https://svetlanasokovikova.ru</span>
               <a href="https://svetlanasokovikova.ru" target="_blank" rel="noopener noreferrer" class="btn-main px-4 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap shrink-0">
                 Открыть сайт ↗
               </a>
@@ -363,14 +373,18 @@
 
           <div class="card rounded-3xl p-7 flex flex-col justify-between">
             <div>
-              <div class="text-xs text-zinc-400 mb-2">Туризм • Каталог и заявки в Telegram</div>
+              <!-- Слот для реального скриншота витрины и админ-панели travel.iv-group.pro -->
+              <div class="mb-5 rounded-2xl border border-dashed border-white/15 bg-[#070709] p-4 text-xs text-zinc-500">
+                Скриншот витрины и админ-панели: добавьте реальный кадр <code class="text-zinc-300">travel.iv-group.pro</code>
+              </div>
+              <div class="text-xs text-zinc-400 mb-2">Туризм • Заявки в Telegram</div>
               <h3 class="font-bold text-xl text-white mb-3">Онлайн-витрина турагентства Withiv</h3>
               <p class="text-sm text-zinc-400 leading-relaxed mb-6">
                 Современный каталог направлений с приёмом заявок в Telegram и кастомной админ-панелью для управления фотоколлажами стран.
               </p>
             </div>
             <div class="pt-4 border-t border-white/[0.08] flex items-center justify-between gap-3">
-              <span class="text-xs font-mono text-zinc-400 truncate">travel.iv-group.pro</span>
+              <span class="text-xs font-mono text-zinc-400 truncate">https://travel.iv-group.pro</span>
               <a href="https://travel.iv-group.pro" target="_blank" rel="noopener noreferrer" class="btn-main px-4 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap shrink-0">
                 Открыть сайт ↗
               </a>
@@ -384,33 +398,35 @@
     <section id="comparison" class="py-16 sm:py-24 border-b border-white/[0.06]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="mb-10">
-          <p class="text-xs font-semibold tracking-[0.16em] text-zinc-500 uppercase mb-2">Выгода в деньгах</p>
+          <p class="text-xs font-semibold tracking-[0.16em] text-zinc-500 uppercase mb-2">Расчёт затрат за 3 года</p>
           <h2 class="h-title font-bold text-2xl sm:text-4xl">Свой сайт vs Конструктор (Тильда и др.)</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="card rounded-3xl p-7">
             <div class="text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">Конструктор (Тильда и др.)</div>
-            <div class="font-bold text-2xl text-white mb-4">от 41 000 ₽ за 3 года</div>
+            <div class="font-bold text-2xl text-white mb-2">от 41 000 ₽ за 3 года</div>
+            <p class="text-xs text-zinc-500 mb-4">Формула: сборка 5 000 ₽ + (1 000 ₽/мес × 36 мес) = 41 000 ₽ (при сборке до 10 000 ₽ — до 46 000 ₽).</p>
             <ul class="space-y-3 text-sm text-zinc-400">
               <li class="flex justify-between gap-3 border-b border-white/[0.06] pb-2.5">
                 <span>Сборка на платформе</span>
                 <span class="text-zinc-200 font-medium whitespace-nowrap">5 000–10 000 ₽</span>
               </li>
               <li class="flex justify-between gap-3 border-b border-white/[0.06] pb-2.5">
-                <span>Ежемесячный тариф</span>
+                <span>Ориентир тарифа (может меняться)</span>
                 <span class="text-zinc-200 font-medium whitespace-nowrap">~1 000 ₽/мес</span>
               </li>
               <li class="flex justify-between gap-3">
-                <span>Права и платформа</span>
-                <span class="text-zinc-300 text-right">Сайт привязан к чужой платформе</span>
+                <span>Хостинг и среда работы</span>
+                <span class="text-zinc-300 text-right">Работает в инфраструктуре выбранного конструктора</span>
               </li>
             </ul>
           </div>
 
           <div class="card rounded-3xl p-7 border-white/25">
             <div class="text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-2">SKOV Technologies</div>
-            <div class="font-bold text-2xl text-white mb-4">16 900 ₽ один раз + 0 ₽/мес</div>
+            <div class="font-bold text-2xl text-white mb-2">16 900 ₽ один раз + 0 ₽/мес за платформу</div>
+            <p class="text-xs text-zinc-500 mb-4">Формула: 16 900 ₽ разово + (0 ₽/мес × 36 мес) = 16 900 ₽ за платформу (без учёта домена/хостинга).</p>
             <ul class="space-y-3 text-sm text-zinc-300">
               <li class="flex justify-between gap-3 border-b border-white/[0.06] pb-2.5">
                 <span>Сайт под ключ</span>
@@ -421,8 +437,8 @@
                 <span class="text-emerald-400 font-semibold whitespace-nowrap">0 ₽/мес</span>
               </li>
               <li class="flex justify-between gap-3">
-                <span>Владение и управление</span>
-                <span class="text-white text-right">Сайт полностью принадлежит вам, удобное управление контентом</span>
+                <span>Управление и код</span>
+                <span class="text-white text-right">Удобная панель управления контентом и исходный проект</span>
               </li>
             </ul>
           </div>
@@ -430,7 +446,7 @@
       </div>
     </section>
 
-    <!-- ФИНАЛЬНЫЙ CTA -->
+    <!-- КОНТАКТЫ И CTA -->
     <section id="contacts" class="py-16 sm:py-24">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="card rounded-3xl p-7 sm:p-12 border-white/15">
@@ -439,19 +455,19 @@
               Ижевск (возможна личная встреча) • Работаем по всей РФ
             </p>
             <h2 class="h-title font-bold text-2xl sm:text-4xl mb-4">
-              Посмотрите, как будет выглядеть первый экран вашего сайта
+              Получите бесплатный макет первого экрана под ваш бизнес
             </h2>
             <p class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
-              Напишите в Telegram или позвоните — разберём задачу и подготовим бесплатный макет первого экрана под ваш бизнес.
+              Напишите в Telegram (@skov_tech) или позвоните по телефону +7 (912) 444-67-83 — обсудим задачу, сроки и покажем вариант первого экрана.
             </p>
             <div class="flex flex-col sm:flex-row gap-3.5">
               <a
-                href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%20%D0%BC%D0%BE%D0%B9%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81."
+                href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B4%20%D0%BC%D0%BE%D0%B9%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81."
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn-main px-6 py-4 rounded-xl text-xs sm:text-sm text-center"
               >
-                Получить бесплатный макет первого экрана под ваш бизнес
+                Получить бесплатный макет первого экрана
               </a>
               <a href="tel:+79124446783" class="px-6 py-4 rounded-xl border border-white/15 hover:border-white/35 text-white font-semibold text-xs sm:text-sm text-center whitespace-nowrap">
                 Позвонить: +7 (912) 444-67-83
@@ -468,7 +484,7 @@
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08]">
         <div class="md:col-span-5 space-y-3">
           <a href="index.html" class="inline-flex items-center gap-3">
-            <img src="logo.png" alt="SKOV" class="h-10 w-auto object-contain mix-blend-lighten">
+            <img src="logo.png" alt="Логотип SKOV Technologies" class="h-10 w-auto object-contain mix-blend-lighten">
             <div class="leading-none">
               <div class="flex items-center gap-1.5 font-bold text-xl tracking-wider text-white">
                 <span>SKOV</span>
@@ -477,7 +493,7 @@
               <div class="text-[10px] font-semibold tracking-[0.26em] text-zinc-400 uppercase mt-1">TECHNOLOGIES</div>
             </div>
           </a>
-          <p class="text-sm text-zinc-400 max-w-sm">Сайты за 16 900 ₽ с управлением контентом и боты для Telegram и MAX от 6 900 ₽ без абонентки.</p>
+          <p class="text-sm text-zinc-400 max-w-sm">Сайты для бизнеса за 16 900 ₽ с панелью управления контентом и боты для Telegram и MAX от 6 900 ₽. 0 ₽/мес за платформу.</p>
           <p class="text-xs font-medium text-zinc-300">Ижевск (возможна личная встреча) • Работаем по всей РФ</p>
         </div>
 
@@ -487,6 +503,7 @@
           <a href="#live-projects" class="block hover:text-white">Реальные проекты</a>
           <a href="services.html" class="block hover:text-white">Услуги и цены</a>
           <a href="#comparison" class="block hover:text-white">Свой сайт vs Конструктор</a>
+          <a href="#contacts" class="block hover:text-white">Контакты</a>
         </div>
 
         <div class="md:col-span-4 space-y-3">
@@ -545,14 +562,19 @@
       }
     })();
 
-    document.getElementById('menu-btn').onclick = () => document.getElementById('mobile-nav').classList.toggle('hidden');
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    menuBtn.onclick = () => {
+      const hidden = mobileNav.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!hidden));
+    };
 
     const niches = {
       beauty: {
         days: 'Демо-прототип • Мобильный вид',
         price: 'Заявки в Telegram',
         title: 'LUMIÈRE STUDIO — запись и услуги для бьюти-студий и мастеров',
-        desc: 'Клиент выбирает услугу и свободное время со смартфона, а заявка мгновенно приходит в Telegram. Адаптивная вёрстка и быстрая навигация без лишних шагов.',
+        desc: 'Демо-прототип: клиент выбирает услугу и свободное время со смартфона, а заявка отправляется в Telegram. Адаптивная вёрстка под мобильные экраны.',
         ctaText: 'Получить бесплатный макет первого экрана',
         ctaHref: 'https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D0%BF%D0%BE%20%D0%B4%D0%B5%D0%BC%D0%BE%20LUMI%C3%88RE%20STUDIO.',
         url: 'https://beauty.skovtech.ru/'
@@ -561,7 +583,7 @@
         days: 'Демо-прототип • Мобильный вид',
         price: 'Заявки в Telegram',
         title: 'CARBON LAB — витрина услуг и заявки для автостудий',
-        desc: 'Клиент со смартфона смотрит перечень услуг по уходу и защите авто и отправляет заявку напрямую в Telegram.',
+        desc: 'Демо-прототип: клиент со смартфона смотрит перечень услуг по уходу и защите авто и отправляет заявку в Telegram.',
         ctaText: 'Получить бесплатный макет первого экрана',
         ctaHref: 'https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D0%BF%D0%BE%20%D0%B4%D0%B5%D0%BC%D0%BE%20CARBON%20LAB.',
         url: 'https://auto.skovtech.ru/'
@@ -570,9 +592,38 @@
 
     const iframe = document.getElementById('iphone-iframe');
     const loader = document.getElementById('iphone-loader');
+    const fallbackBox = document.getElementById('td-fallback');
+    const fallbackLink = document.getElementById('td-fallback-link');
     let loaderTimer = null;
+    let fallbackTimer = null;
 
-    iframe.addEventListener('load', () => { clearTimeout(loaderTimer); loader.classList.add('hidden'); });
+    function armDemoTimers(targetUrl) {
+      clearTimeout(loaderTimer);
+      clearTimeout(fallbackTimer);
+      fallbackBox.classList.add('hidden');
+      fallbackLink.href = targetUrl;
+      loader.classList.remove('hidden');
+      loaderTimer = setTimeout(() => loader.classList.add('hidden'), 1800);
+      fallbackTimer = setTimeout(() => {
+        loader.classList.add('hidden');
+        fallbackBox.classList.remove('hidden');
+      }, 6500);
+    }
+
+    iframe.addEventListener('load', () => {
+      clearTimeout(loaderTimer);
+      clearTimeout(fallbackTimer);
+      loader.classList.add('hidden');
+      fallbackBox.classList.add('hidden');
+    });
+
+    iframe.addEventListener('error', () => {
+      clearTimeout(loaderTimer);
+      clearTimeout(fallbackTimer);
+      loader.classList.add('hidden');
+      fallbackLink.href = iframe.src;
+      fallbackBox.classList.remove('hidden');
+    });
 
     document.querySelectorAll('#testdrive-tabs .demo-tab').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -589,10 +640,8 @@
         ctaLink.href = item.ctaHref;
         document.getElementById('td-ext-link').href = item.url;
         if (iframe.src !== item.url) {
-          loader.classList.remove('hidden');
+          armDemoTimers(item.url);
           iframe.src = item.url;
-          clearTimeout(loaderTimer);
-          loaderTimer = setTimeout(() => loader.classList.add('hidden'), 1800);
         }
       });
     });
