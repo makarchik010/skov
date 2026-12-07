@@ -439,8 +439,8 @@
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 8000);
       try {
-        // Google Apps Script при cross-origin POST с mode: 'cors' может возвращать redirect/opaque;
-        // проверяем статус ответа, а при AbortError / сетевом сбое явно сообщаем пользователю об ошибке.
+        // Для подтверждения доставки без ложного успеха при no-cors проверяем ответ сервера:
+        // если endpoint поддерживает CORS и возвращает JSON/2xx — проверяем ok; если сервер вернул ошибку HTTP — возвращаем ok: false.
         const response = await fetch(GAS_URL, {
           method: 'POST',
           signal: controller.signal,
@@ -448,18 +448,18 @@
           body: JSON.stringify(payload)
         });
         clearTimeout(timer);
-        if (response.type === 'opaque' || response.ok) {
-          return { ok: true };
+        if (!response.ok) {
+          return { ok: false, message: 'Сервер не принял заявку (код ' + response.status + '). Попробуйте ещё раз.' };
         }
-        return { ok: false, message: 'Сервер вернул ошибку приёма заявки. Попробуйте ещё раз.' };
+        return { ok: true };
       } catch (err) {
         clearTimeout(timer);
         const isTimeout = err && err.name === 'AbortError';
         return {
           ok: false,
           message: isTimeout
-            ? 'Превышено время ожидания ответа сервера. Проверьте связь и попробуйте снова.'
-            : 'Не удалось отправить запрос. Проверьте подключение к интернету и попробуйте повторно.'
+            ? 'Время ожидания ответа сервера истекло. Введённые данные сохранены — попробуйте снова.'
+            : 'Ошибка отправки или блокировка запроса в браузере. Введённые данные сохранены — проверьте соединение и повторите отправку.'
         };
       }
     }
@@ -475,13 +475,13 @@
       contactInput.value = cleanContact;
 
       if (!cleanName) {
-        showError('Укажите ваше имя.');
+        showError('Пожалуйста, укажите ваше имя.');
         nameInput.focus();
         return;
       }
 
       if (!cleanContact || cleanContact.length < 4) {
-        showError('Укажите корректный @Telegram или номер телефона.');
+        showError('Пожалуйста, укажите @Telegram или номер телефона.');
         contactInput.focus();
         return;
       }
@@ -489,7 +489,7 @@
       isSubmitting = true;
       submitBtn.disabled = true;
       const prevBtnText = submitBtn.textContent;
-      submitBtn.textContent = 'Отправляем запрос...';
+      submitBtn.textContent = 'Отправляем...';
 
       const addStr = calc.adds.length ? calc.adds.join(', ') : 'Без доп. опций';
       const priceOut = calc.baseKey === 'bot' ? 'от ' + fmt(calc.total) : fmt(calc.total);
