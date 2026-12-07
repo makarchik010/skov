@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#090a0b;--panel:#101214;--panel2:#141719;--text:#f4f5f5;--muted:#9a9fa3;--line:rgba(255,255,255,.09);--accent:#b7f36b;--max:1160px}
+    :root{--bg:#080b10;--panel:#0e131a;--panel2:#141c26;--text:#f1f4f7;--muted:#929eaa;--line:rgba(190,207,225,.12);--accent:#b8c9dc;--max:1160px}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:90px}
     body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -42,21 +42,21 @@
     .phone{font-size:12px;color:#c5c9ca;white-space:nowrap}
     .button{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 20px;border:1px solid transparent;border-radius:8px;font-size:13px;font-weight:800;transition:transform .2s,border-color .2s,background .2s}
     .button:hover{transform:translateY(-2px)}
-    .button-primary{background:var(--accent);color:#10130b}
-    .button-primary:hover{background:#c9ff80}
+    .button-primary{background:var(--accent);color:#0a1018}
+    .button-primary:hover{background:#d3dfeb}
     .button-ghost{border-color:rgba(255,255,255,.17);color:#f3f5f5;background:rgba(255,255,255,.025)}
     .button-ghost:hover{border-color:rgba(255,255,255,.42)}
     .menu-button{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:8px;background:transparent;color:#fff;font-size:20px}
     .mobile-nav{display:none;padding:8px 0 20px;border-top:1px solid var(--line)}
     .mobile-nav a{display:block;padding:12px 0;color:#c1c6c8;font-size:14px}
     .hero{padding:106px 0 82px;position:relative;overflow:hidden}
-    .hero:after{content:"";position:absolute;width:480px;height:480px;right:-170px;top:-210px;border-radius:50%;background:radial-gradient(circle,rgba(183,243,107,.10),transparent 68%);pointer-events:none}
+    .hero:after{content:"";position:absolute;width:480px;height:480px;right:-170px;top:-210px;border-radius:50%;background:radial-gradient(circle,rgba(143,174,207,.14),transparent 68%);pointer-events:none}
     .hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);gap:64px;align-items:end;position:relative;z-index:1}
     h1{max-width:780px;margin:25px 0 22px;font-size:clamp(42px,6.2vw,76px);line-height:1.04;letter-spacing:-.065em;font-weight:700}
     h1 span{color:var(--accent)}
     .hero-copy{max-width:620px;color:#aeb4b7;font-size:17px;line-height:1.8}
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-    .hero-note{max-width:310px;margin:0 0 7px;padding:24px 0 0 25px;border-left:1px solid rgba(183,243,107,.45)}
+    .hero-note{max-width:310px;margin:0 0 7px;padding:24px 0 0 25px;border-left:1px solid rgba(184,201,220,.45)}
     .hero-note strong{display:block;font-size:20px;line-height:1.35;letter-spacing:-.03em}
     .hero-note p{margin:10px 0 0;color:var(--muted);font-size:12px;line-height:1.7}
     .hero-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:92px;padding-top:27px;border-top:1px solid var(--line)}
@@ -68,7 +68,7 @@
     .section-intro{max-width:420px;color:var(--muted);font-size:13px;line-height:1.8}
     .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
     .service{min-height:240px;padding:29px 30px;background:var(--panel);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .2s,transform .2s}
-    .service:hover{border-color:rgba(183,243,107,.42);transform:translateY(-3px)}
+    .service:hover{border-color:rgba(184,201,220,.42);transform:translateY(-3px)}
     .service-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
     .service-number{color:#777f83;font-size:11px;letter-spacing:.1em}
     .service-icon{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;color:var(--accent);font-size:17px}
@@ -93,9 +93,9 @@
     .demo-title span{color:var(--muted);font-size:11px}
     .demo-links{display:flex;flex-wrap:wrap;gap:10px}
     .demo-link{padding:12px 15px;border:1px solid var(--line);border-radius:7px;color:#c6cbcd;font-size:12px}
-    .demo-link:hover{border-color:rgba(183,243,107,.45);color:#fff}
+    .demo-link:hover{border-color:rgba(184,201,220,.45);color:#fff}
     .approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-    .step{padding-top:20px;border-top:1px solid rgba(183,243,107,.45)}
+    .step{padding-top:20px;border-top:1px solid rgba(184,201,220,.45)}
     .step-num{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.12em}
     .step h3{margin:18px 0 9px;font-size:18px}
     .step p{margin:0;color:var(--muted);font-size:12px;line-height:1.8}
@@ -103,7 +103,7 @@
     .principle h2{margin:14px 0 0;font-size:clamp(28px,3.5vw,42px);line-height:1.15;letter-spacing:-.05em}
     .principle-copy{color:var(--muted);font-size:13px;line-height:1.9}
     .principle-copy strong{color:#f2f4f4}
-    .cta{padding:100px 0;text-align:center;border-top:1px solid var(--line);background:radial-gradient(ellipse at 50% 100%,rgba(183,243,107,.08),transparent 55%)}
+    .cta{padding:100px 0;text-align:center;border-top:1px solid var(--line);background:radial-gradient(ellipse at 50% 100%,rgba(143,174,207,.10),transparent 55%)}
     .cta h2{max-width:780px;margin:18px auto;font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.055em}
     .cta p{max-width:550px;margin:0 auto;color:var(--muted);font-size:14px;line-height:1.8}
     .cta .button{margin-top:28px}
@@ -116,6 +116,58 @@
     @media(max-width:900px){.nav-links{gap:17px}.phone{display:none}.hero-grid{grid-template-columns:1fr;gap:36px}.hero-note{max-width:520px}.hero-bottom{margin-top:65px}}
     @media(max-width:700px){.wrap{width:min(100% - 36px,var(--max))}.nav{height:68px}.nav-links,.nav-actions .button{display:none}.menu-button{display:block}.mobile-nav.open{display:block}.hero{padding:76px 0 58px}h1{font-size:clamp(42px,12vw,60px)}.hero-copy{font-size:15px}.hero-bottom{grid-template-columns:1fr;gap:18px;margin-top:55px}.metric{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:start}.metric span{margin:0}.section{padding:70px 0}.section-head{display:block}.section-intro{margin-top:15px}.service-grid,.projects{grid-template-columns:1fr}.service{min-height:220px;padding:24px}.project{min-height:230px;padding:25px}.approach-grid{grid-template-columns:1fr;gap:28px}.principle{grid-template-columns:1fr;gap:20px;padding:27px}.cta{padding:76px 0}.footer-row{align-items:flex-start;flex-direction:column}.footer-contact{text-align:left}.footer-links{gap:14px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+    /* Premium technology art direction */
+    body{background-image:linear-gradient(rgba(184,201,220,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(184,201,220,.022) 1px,transparent 1px);background-size:72px 72px;background-position:center top}
+    .site-header{background:rgba(8,11,16,.91)}
+    .brand img{filter:grayscale(1) brightness(1.7)}
+    .brand-name{letter-spacing:.16em}
+    .nav-links{font-size:11px;letter-spacing:.045em}
+    .button{border-radius:4px;letter-spacing:.015em}
+    .button-primary{background:var(--accent);color:#0a1018}
+    .button-primary:hover{background:#d3dfeb}
+    .button-ghost{border-radius:4px}
+    .hero{padding-top:112px}
+    .hero:after{width:620px;height:620px;right:-240px;top:-250px;background:radial-gradient(circle,rgba(143,174,207,.14),transparent 68%)}
+    .hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:54px;align-items:center}
+    h1{font-size:clamp(48px,6.6vw,82px);font-weight:600;letter-spacing:-.075em;line-height:.99}
+    h1 span{color:#b8c9dc}
+    .hero-copy{max-width:560px;font-size:15px;line-height:1.9}
+    .eyebrow{font-size:10px;letter-spacing:.19em}
+    .hero-visual{max-width:490px;width:100%;justify-self:end;padding:18px;border:1px solid rgba(184,201,220,.18);background:linear-gradient(145deg,rgba(25,36,49,.78),rgba(10,15,22,.86));box-shadow:0 28px 90px rgba(0,0,0,.32);position:relative}
+    .hero-visual:before{content:"";position:absolute;inset:8px;border:1px solid rgba(184,201,220,.06);pointer-events:none}
+    .visual-top,.visual-foot{display:flex;justify-content:space-between;gap:12px;color:#8291a1;font-size:8px;font-weight:800;letter-spacing:.16em}
+    .live-dot{color:#a9c5b7}
+    .visual-window{margin:18px 0 16px;background:#0b1119;border:1px solid rgba(184,201,220,.14);position:relative;z-index:1}
+    .window-head{height:44px;display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid rgba(184,201,220,.11);color:#8190a0;font-size:8px;font-weight:800;letter-spacing:.12em}
+    .window-mark{width:22px;height:22px;display:grid;place-items:center;background:#b8c9dc;color:#0b1119;font-size:11px;font-weight:800}
+    .window-menu{margin-left:auto;letter-spacing:3px}
+    .window-body{padding:22px 18px 16px}
+    .window-kicker{color:#718194;font-size:8px;letter-spacing:.15em;font-weight:700}
+    .window-title{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:18px;font-weight:600;letter-spacing:-.04em}
+    .window-title b{color:#b8c9dc;font-size:16px}
+    .window-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+    .window-stats div{padding:12px;background:#111b27;border:1px solid rgba(184,201,220,.09)}
+    .window-stats strong{display:block;font-size:23px;font-weight:600;letter-spacing:-.06em}
+    .window-stats small{display:block;margin-top:4px;color:#7f8d9b;font-size:9px}
+    .window-line{display:grid;grid-template-columns:44px 7px 1fr auto;align-items:center;gap:9px;padding:11px 0;border-top:1px solid rgba(184,201,220,.09);font-size:9px}
+    .window-line span{color:#758496;font-variant-numeric:tabular-nums}
+    .window-line i{width:6px;height:6px;border-radius:50%;background:#a9c5b7}
+    .window-line b{font-weight:600;color:#cbd4dd}
+    .window-line em{font-size:8px;font-style:normal;color:#a9c5b7}
+    .window-line em.pending{color:#c7b58d}
+    .visual-foot{padding-top:2px}
+    .service,.project{border-radius:4px;background:linear-gradient(145deg,#101720,#0b1017)}
+    .service-icon{border-radius:4px;color:#b8c9dc}
+    .service:hover{border-color:rgba(184,201,220,.42)}
+    .project-label{color:#b8c9dc}
+    .arrow,.project-link span,.step-num{color:#b8c9dc}
+    .principle{border-radius:4px;background:linear-gradient(120deg,#111a24,#0d131b)}
+    .demo-link{border-radius:4px}
+    .step{border-top-color:rgba(184,201,220,.45)}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:42px}.hero-visual{justify-self:start;max-width:560px}}
+    @media(max-width:700px){.hero{padding-top:78px}.hero-visual{padding:13px}.window-body{padding:18px 13px 12px}.window-line{grid-template-columns:40px 6px 1fr auto;gap:7px}.window-line b{font-size:8px}}
+
   </style>
 </head>
 <body>
@@ -146,16 +198,27 @@
         <div class="hero-grid">
           <div>
             <div class="eyebrow">Ижевск · Работаем по всей России</div>
-            <h1>Создаём цифровые решения <span>для бизнеса.</span></h1>
-            <p class="hero-copy">Разрабатываем сайты и автоматизируем процессы: от первого обращения клиента до записи, заказа и внутреннего учёта.</p>
+            <h1>Технологии,<br>которые <span>работают.</span></h1>
+            <p class="hero-copy">Проектируем сайты и цифровые инструменты, которые упрощают процессы, усиливают сервис и помогают бизнесу работать точнее.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer">Обсудить задачу <span>↗</span></a>
               <a class="button button-ghost" href="cases.html">Посмотреть проекты</a>
             </div>
           </div>
-          <aside class="hero-note">
-            <strong>Не просто сайт или бот. Инструмент, который решает конкретную задачу.</strong>
-            <p>Разбираемся в процессе, предлагаем подходящее решение и доводим его до запуска.</p>
+          <aside class="hero-visual" aria-label="Пример интерфейса цифрового продукта">
+            <div class="visual-top"><span>SKOV / DIGITAL SYSTEMS</span><span class="live-dot">● ONLINE</span></div>
+            <div class="visual-window">
+              <div class="window-head"><span class="window-mark">S.</span><span>ПАНЕЛЬ УПРАВЛЕНИЯ</span><span class="window-menu">•••</span></div>
+              <div class="window-body">
+                <div class="window-kicker">РАБОЧЕЕ ПРОСТРАНСТВО / 01</div>
+                <div class="window-title">Записи на сегодня <b>↗</b></div>
+                <div class="window-stats"><div><strong>12</strong><small>Всего записей</small></div><div><strong>08</strong><small>Подтверждено</small></div></div>
+                <div class="window-line"><span>09:30</span><i></i><b>Первичная консультация</b><em>Готово</em></div>
+                <div class="window-line"><span>11:00</span><i></i><b>Повторная встреча</b><em>Готово</em></div>
+                <div class="window-line"><span>13:30</span><i></i><b>Новая заявка</b><em class="pending">Ожидает</em></div>
+              </div>
+            </div>
+            <div class="visual-foot"><span>ИНТЕРФЕЙСЫ · АВТОМАТИЗАЦИЯ · WEB</span><span>01 — 03</span></div>
           </aside>
         </div>
         <div class="hero-bottom">
