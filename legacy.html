@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKOV Technologies — разработка сайтов, Telegram-ботов и Mini Apps под ключ</title>
+  <meta name="description" content="SKOV Technologies (Ижевск) — создаём быстрые сайты, Telegram-ботов для онлайн-записи и учёта клиентов без ежемесячной абонентки. Запуск от 2 дней." />
+  <meta name="keywords" content="SKOV, SKOV Technologies, создание сайтов и ботов Ижевск, разработка Telegram ботов, Telegram Mini Apps под ключ" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://skovtech.ru/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SKOV Technologies" />
+  <meta property="og:title" content="SKOV Technologies — разработка сайтов, Telegram-ботов и Mini Apps под ключ" />
+  <meta property="og:description" content="SKOV Technologies (Ижевск) — создаём быстрые сайты, Telegram-ботов для онлайн-записи и учёта клиентов без ежемесячной абонентки. Запуск от 2 дней." />
+  <meta property="og:url" content="https://skovtech.ru/" />
+  <meta property="og:image" content="https://skovtech.ru/logo.png" />
+
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="shortcut icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: #050505;
+      color: #F4F4F5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .h-title {
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #FFFFFF 0%, #D4D4D8 55%, #71717A 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .card {
+      background: #0E0E11;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: border-color 0.2s ease;
+    }
+    .card:hover { border-color: rgba(255, 255, 255, 0.22); }
+    .btn-main {
+      background: #FFFFFF;
+      color: #050505;
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+    .btn-main:hover { opacity: 0.9; }
+    .demo-tab {
+      background: #0E0E11;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #A1A1AA;
+      transition: all 0.2s ease;
+    }
+    .demo-tab:hover { border-color: rgba(255, 255, 255, 0.28); color: #FFFFFF; }
+    .demo-tab.is-active { background: #FFFFFF; border-color: #FFFFFF; color: #050505; font-weight: 600; }
+    .iphone-frame {
+      width: 100%;
+      max-width: 372px;
+      height: 720px;
+      border-radius: 50px;
+      background: #09090B;
+      border: 3px solid #27272A;
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.12), 0 30px 70px -15px rgba(0,0,0,0.95);
+      position: relative;
+      overflow: hidden;
+    }
+    .iphone-island {
+      width: 112px;
+      height: 28px;
+      background: #000000;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.08);
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      pointer-events: none;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spinner {
+      width: 28px;
+      height: 28px;
+      border: 2.5px solid rgba(255,255,255,0.15);
+      border-top-color: #FFFFFF;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+    }
+  </style>
+</head>
+<body class="selection:bg-white selection:text-black">
+
+  <header class="sticky top-0 z-40 border-b border-white/[0.08] bg-[#050505]/95">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="logo.png" alt="SKOV" class="h-9 w-auto object-contain mix-blend-lighten">
+        <div class="leading-none">
+          <div class="flex items-center gap-1.5 font-bold text-lg sm:text-xl tracking-wider text-white">
+            <span>SKOV</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+          </div>
+          <div class="text-[10px] font-semibold tracking-[0.26em] text-zinc-400 uppercase mt-1">TECHNOLOGIES</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="index.html" class="text-white font-medium">Главная</a>
+        <a href="cases.html" class="hover:text-white">Кейсы</a>
+        <a href="services.html" class="hover:text-white">Услуги и цены</a>
+        <a href="about.html" class="hover:text-white">О студии</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="tel:+79124446783" class="hidden sm:inline text-sm text-zinc-300 hover:text-white whitespace-nowrap">+7 (912) 444-67-83</a>
+        <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="btn-main px-4 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap">Telegram</a>
+        <button id="menu-btn" aria-label="Меню" class="md:hidden p-2 rounded-xl border border-white/10 text-zinc-300">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden md:hidden border-t border-white/[0.08] bg-[#09090B] px-4 py-4 space-y-2 text-sm">
+      <a href="index.html" class="block py-2 text-white font-medium">Главная</a>
+      <a href="cases.html" class="block py-2 text-zinc-400">Кейсы</a>
+      <a href="services.html" class="block py-2 text-zinc-400">Услуги и цены</a>
+      <a href="about.html" class="block py-2 text-zinc-400">О студии</a>
+      <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+        <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="text-white font-semibold">@skov_tech</a>
+        <a href="tel:+79124446783" class="text-zinc-400 whitespace-nowrap">+7 (912) 444-67-83</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-16 sm:py-28 border-b border-white/[0.06]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold tracking-[0.18em] text-zinc-400 uppercase mb-5">г. Ижевск • Работаем по всей РФ</p>
+          <h1 class="h-title font-bold text-4xl sm:text-6xl leading-[1.06] mb-6">
+            Онлайн-запись, учёт финансов и сайты под ключ
+          </h1>
+          <p class="text-base sm:text-xl text-zinc-400 leading-relaxed mb-8 max-w-2xl">
+            Запускаем Telegram-ботов, Mini Apps и сайты со связкой с Google Таблицами за 2–5 дней. Платите один раз — 0 ₽/мес абонентки.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="btn-main px-8 py-4 rounded-2xl text-sm sm:text-base text-center whitespace-nowrap">Написать в Telegram (@skov_tech)</a>
+            <a href="services.html" class="px-8 py-4 rounded-2xl border border-white/20 hover:border-white/45 bg-white/[0.03] text-white font-semibold text-sm sm:text-base text-center whitespace-nowrap">Рассчитать стоимость</a>
+            <a href="#live-testdrive" class="px-6 py-4 rounded-2xl border border-white/10 hover:border-white/30 text-zinc-300 hover:text-white font-medium text-sm sm:text-base text-center whitespace-nowrap">Тест-драйв ↓</a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-14 mt-14 sm:pt-16 sm:mt-16 border-t border-white/[0.08]">
+          <div>
+            <div class="font-bold text-3xl text-white">0 ₽/мес</div>
+            <p class="text-sm text-zinc-400 mt-1.5">Разовый платёж вместо 2 500 ₽/мес за аренду CRM.</p>
+          </div>
+          <div>
+            <div class="font-bold text-3xl text-white">2–5 дней</div>
+            <p class="text-sm text-zinc-400 mt-1.5">Быстрый запуск рабочей системы без лишних созвонов.</p>
+          </div>
+          <div>
+            <div class="font-bold text-3xl text-white">Google Таблицы</div>
+            <p class="text-sm text-zinc-400 mt-1.5">Прозрачная база и финансы для админа и бухгалтера.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="live-testdrive" class="py-24 sm:py-32 border-b border-white/[0.06]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="mb-10">
+          <p class="text-xs font-semibold tracking-[0.18em] text-zinc-500 uppercase mb-3">Интерактив</p>
+          <h2 class="h-title font-bold text-3xl sm:text-5xl leading-[1.1] mb-8">
+            Живой тест-драйв наших решений
+          </h2>
+
+          <div class="flex flex-wrap gap-3" id="testdrive-tabs">
+            <button type="button" data-niche="expert" class="demo-tab is-active px-5 py-3 rounded-xl text-xs sm:text-sm whitespace-nowrap">Частная практика / Психолог</button>
+            <button type="button" data-niche="beauty" class="demo-tab px-5 py-3 rounded-xl text-xs sm:text-sm whitespace-nowrap">Бьюти и мастера</button>
+            <button type="button" data-niche="auto" class="demo-tab px-5 py-3 rounded-xl text-xs sm:text-sm whitespace-nowrap">Тонировка и детейлинг</button>
+            <button type="button" data-niche="food" class="demo-tab px-5 py-3 rounded-xl text-xs sm:text-sm whitespace-nowrap">Ресторан и доставка</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div class="card rounded-3xl p-7 sm:p-9 border-white/15">
+              <div class="flex flex-wrap items-center gap-2.5 mb-5">
+                <span id="td-tag-days" class="px-3 py-1 rounded-lg bg-white/[0.06] border border-white/10 text-xs font-medium text-zinc-200">Запуск: 2–3 дня</span>
+                <span id="td-tag-price" class="px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/25 text-xs font-semibold text-emerald-300">Под ключ: от 7 900 ₽</span>
+              </div>
+
+              <h3 id="td-title" class="font-bold text-2xl sm:text-3xl text-white leading-tight mb-4">
+                Личный сайт эксперта, запись на консультации и смена цен из Telegram
+              </h3>
+
+              <p id="td-desc" class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
+                Клиент из сторис изучает услуги, формат работы и записывается на сессию в 2 клика — заявка сразу падает в Telegram и в Google Таблицу без абонентки за конструкторы.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3">
+                <a id="td-calc-link" href="services.html?base=site" class="btn-main px-6 py-4 rounded-xl text-sm text-center whitespace-nowrap">Хочу такое же решение</a>
+                <a id="td-ext-link" href="https://svetlanasokovikova.ru/" target="_blank" rel="noopener noreferrer" class="px-6 py-4 rounded-xl border border-white/15 hover:border-white/35 text-white text-sm font-medium text-center whitespace-nowrap">Открыть на весь экран ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col items-center">
+            <div class="iphone-frame">
+              <div class="iphone-island"></div>
+              <div id="iphone-loader" class="hidden absolute inset-0 z-10 bg-[#09090B]/90 flex flex-col items-center justify-center gap-3">
+                <div class="spinner"></div>
+                <span class="text-xs text-zinc-400">Загружаем демо...</span>
+              </div>
+              <iframe id="iphone-iframe" src="https://svetlanasokovikova.ru/" title="Живое демо SKOV TECHNOLOGIES" class="w-full h-full border-0 bg-[#050505]" loading="lazy"></iframe>
+            </div>
+            <p class="text-xs text-zinc-400 text-center mt-4">Покликайте прямо внутри экрана — это живые рабочие системы</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 sm:py-32 border-b border-white/[0.06]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-end justify-between gap-4 mb-10">
+          <h2 class="h-title font-bold text-2xl sm:text-4xl">Решения и цены</h2>
+          <a href="services.html" class="text-sm text-zinc-300 hover:text-white whitespace-nowrap">Калькулятор →</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="services.html?base=site" class="card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-xl text-white mb-2">Одностраничный сайт</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">Упаковка услуг, прайс и быстрая запись в Telegram. Идеально для экспертов и мастеров.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-white/[0.08] flex items-center justify-between">
+              <span class="font-bold text-lg text-white">от 7 900 ₽</span>
+              <span class="text-xs text-zinc-400">Рассчитать →</span>
+            </div>
+          </a>
+
+          <a href="services.html?base=bot" class="card rounded-3xl p-7 border-white/20 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-xl text-white mb-2">Боты записи и учёта</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">Онлайн-запись 24/7 и автозаполнение кассы в Google Таблице.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-white/[0.08] flex items-center justify-between">
+              <span class="font-bold text-lg text-white">от 6 900 ₽</span>
+              <span class="text-xs text-zinc-400">Рассчитать →</span>
+            </div>
+          </a>
+
+          <a href="services.html?base=multi" class="card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-xl text-white mb-2">Многостраничный сайт</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">Сложный сайт с разделами, портфолио и панелью управления из Telegram.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-white/[0.08] flex items-center justify-between">
+              <span class="font-bold text-lg text-white">от 16 900 ₽</span>
+              <span class="text-xs text-zinc-400">Рассчитать →</span>
+            </div>
+          </a>
+
+          <a href="services.html?base=miniapp" class="card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-xl text-white mb-2">Telegram Mini Apps</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">Витрина товаров или меню, корзина и заказы внутри Telegram.</p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-white/[0.08] flex items-center justify-between">
+              <span class="font-bold text-lg text-white">от 16 900 ₽</span>
+              <span class="text-xs text-zinc-400">Рассчитать →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 sm:py-32">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-end justify-between gap-4 mb-10">
+          <h2 class="h-title font-bold text-2xl sm:text-4xl">Все проекты в работе</h2>
+          <a href="cases.html" class="text-sm text-zinc-300 hover:text-white whitespace-nowrap">Подробнее →</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="card rounded-3xl p-7 border-white/20 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-lg text-white mb-2">Частная практика (юрист / психолог)</h3>
+              <p class="text-sm text-zinc-400 mb-6">Ручная запись в чатах → сайт со сменой цен из TG и автозапись в таблицу.</p>
+            </div>
+            <a href="https://svetlanasokovikova.ru" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:underline">Открыть демо ↗</a>
+          </div>
+
+          <div class="card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-lg text-white mb-2">Бьюти-студия и частные мастера</h3>
+              <p class="text-sm text-zinc-400 mb-6">Долгая переписка в директе → онлайн-запись из соцсетей за 3 касания.</p>
+            </div>
+            <a href="https://beauty.skovtech.ru/" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:underline">Открыть демо ↗</a>
+          </div>
+
+          <div class="card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-lg text-white mb-2">Студия тонировки и автоуслуг</h3>
+              <p class="text-sm text-zinc-400 mb-6">Звонки в бокс → онлайн-запись на услуги и учёт загрузки в таблице.</p>
+            </div>
+            <a href="https://auto.skovtech.ru/" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:underline">Открыть демо ↗</a>
+          </div>
+
+          <div class="card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-lg text-white mb-2">Ресторан L'Atelier Bistro</h3>
+              <p class="text-sm text-zinc-400 mb-6">Комиссия агрегаторов 30% → свой Telegram Mini App с меню и корзиной.</p>
+            </div>
+            <a href="https://food.skovtech.ru/" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:underline">Открыть демо ↗</a>
+          </div>
+
+          <div class="card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-lg text-white mb-2">Турагентство Withiv (ВизАйВи)</h3>
+              <p class="text-sm text-zinc-400 mb-6">Ручной подбор туров → онлайн-поиск по 80+ операторам (Tourvisor API) на сайте <a href="https://travel.iv-group.pro/" target="_blank" rel="noopener noreferrer" class="text-zinc-200 underline hover:text-white">travel.iv-group.pro</a> и лиды в TG.</p>
+            </div>
+            <a href="https://travel.iv-group.pro/" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:underline">Открыть проект ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-16 border-t border-white/[0.08] bg-[#050505]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08]">
+        <div class="md:col-span-5 space-y-3">
+          <a href="index.html" class="inline-flex items-center gap-3">
+            <img src="logo.png" alt="SKOV" class="h-10 w-auto object-contain mix-blend-lighten">
+            <div class="leading-none">
+              <div class="flex items-center gap-1.5 font-bold text-xl tracking-wider text-white">
+                <span>SKOV</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+              </div>
+              <div class="text-[10px] font-semibold tracking-[0.26em] text-zinc-400 uppercase mt-1">TECHNOLOGIES</div>
+            </div>
+          </a>
+          <p class="text-sm text-zinc-400 max-w-sm">Автоматизация записи, учёт в Google Таблицах и сайты под ключ без абонентки.</p>
+          <p class="text-xs font-medium text-zinc-300">г. Ижевск • Работаем по всей РФ</p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5 text-sm text-zinc-400">
+          <div class="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-3">Разделы</div>
+          <a href="index.html" class="block text-white">Главная</a>
+          <a href="cases.html" class="block hover:text-white">Кейсы</a>
+          <a href="services.html" class="block hover:text-white">Услуги и цены</a>
+          <a href="about.html" class="block hover:text-white">О студии</a>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <div class="text-xs font-semibold uppercase tracking-widest text-zinc-500">Связь</div>
+          <a href="tel:+79124446783" class="block font-bold text-lg text-white whitespace-nowrap">+7 (912) 444-67-83</a>
+          <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="btn-main inline-block px-5 py-3 rounded-xl text-xs sm:text-sm whitespace-nowrap">Написать в Telegram (@skov_tech)</a>
+          <p class="text-xs text-zinc-500">Ежедневно 09:00–21:00 (Ижевск / МСК+1)</p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between gap-2 text-xs text-zinc-500">
+        <p>© 2026 SKOV TECHNOLOGIES. Все права защищены.</p>
+        <p>г. Ижевск • Работаем по всей РФ</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const GAS_URL = 'https://script.google.com/macros/s/AKfycbwiQ8z36SPiAx9nXrSme8QEuY2A0TMVp40YVno_rr9IfHBHja6LbA73hDrXajrXOM7b9g/exec';
+      const IGNORE_KEY = 'skov_ignore';
+
+      try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('admin') === '1' || params.get('ignore') === '1') localStorage.setItem(IGNORE_KEY, '1');
+        else if (params.get('admin') === '0' || params.get('ignore') === '0') localStorage.removeItem(IGNORE_KEY);
+      } catch (e) {}
+
+      const ua = (navigator.userAgent || '').toLowerCase();
+      const ref = (document.referrer || '').toLowerCase();
+      const isBot = navigator.webdriver === true || /bot|crawl|spider|slurp|yandex|google|bing|baidu|duckduck|telegram|vkshare|whatsapp|facebook|twitter|headless|lighthouse|pingdom|uptime|dataindex|curl|wget|python/i.test(ua) || /dataindex\.pro/i.test(ref);
+
+      let ignored = false;
+      try { ignored = localStorage.getItem(IGNORE_KEY) === '1'; } catch (e) {}
+
+      if (!ignored && !isBot) {
+        let canSend = true;
+        try {
+          const prev = Number(sessionStorage.getItem('skov_hit_index') || '0');
+          if (Date.now() - prev < 10000) canSend = false;
+          else sessionStorage.setItem('skov_hit_index', String(Date.now()));
+        } catch (e) {}
+
+        if (canSend) {
+          let uniq = false;
+          try { if (!localStorage.getItem('skov_v')) { uniq = true; localStorage.setItem('skov_v', '1'); } } catch (e) {}
+          const utm = new URLSearchParams(window.location.search).get('utm_source');
+          const cleanRef = utm ? ('utm:' + utm) : (document.referrer || 'direct');
+          fetch(GAS_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            keepalive: true,
+            body: JSON.stringify({ event: 'page_view', is_unique: uniq, page: 'index.html', referrer: cleanRef })
+          }).catch(() => {});
+        }
+      }
+    })();
+
+    document.getElementById('menu-btn').onclick = () => document.getElementById('mobile-nav').classList.toggle('hidden');
+
+    const niches = {
+      expert: {
+        days: 'Запуск: 2–3 дня',
+        price: 'Под ключ: от 7 900 ₽',
+        title: 'Личный сайт эксперта, запись на консультации и смена цен из Telegram',
+        desc: 'Клиент из сторис изучает услуги, формат работы и записывается на сессию в 2 клика — заявка сразу падает в Telegram и в Google Таблицу без абонентки за конструкторы.',
+        calc: 'services.html?base=site',
+        url: 'https://svetlanasokovikova.ru/'
+      },
+      beauty: {
+        days: 'Запуск: 2–3 дня',
+        price: 'Под ключ: от 6 900 ₽',
+        title: 'Онлайн-запись из соцсетей за 3 касания вместо переписки в директе',
+        desc: 'Клиент сам выбирает мастера, процедуру и время 24/7 — администратор получает готовое уведомление и чистую кассу.',
+        calc: 'services.html?base=bot',
+        url: 'https://beauty.skovtech.ru/'
+      },
+      auto: {
+        days: 'Запуск: 2–3 дня',
+        price: 'Под ключ: от 6 900 ₽',
+        title: 'Запись в бокс без звонков и учёт загрузки для админа',
+        desc: 'Автовладелец выбирает услугу и свободное окно прямо в смартфоне, а заявка и сумма сразу фиксируются в Google Таблице.',
+        calc: 'services.html?base=bot',
+        url: 'https://auto.skovtech.ru/'
+      },
+      food: {
+        days: 'Запуск: 4–5 дней',
+        price: 'Под ключ: от 16 900 ₽',
+        title: 'Заказы прямо в Telegram без комиссии агрегаторов 30%',
+        desc: 'Полноценное приложение внутри мессенджера: витрина блюд, корзина, оформление доставки и передача заказа на кухню.',
+        calc: 'services.html?base=miniapp',
+        url: 'https://food.skovtech.ru/'
+      }
+    };
+
+    const iframe = document.getElementById('iphone-iframe');
+    const loader = document.getElementById('iphone-loader');
+    let loaderTimer = null;
+
+    iframe.addEventListener('load', () => { clearTimeout(loaderTimer); loader.classList.add('hidden'); });
+
+    document.querySelectorAll('#testdrive-tabs .demo-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = niches[btn.dataset.niche];
+        if (!item) return;
+        document.querySelectorAll('#testdrive-tabs .demo-tab').forEach(t => t.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        document.getElementById('td-tag-days').textContent = item.days;
+        document.getElementById('td-tag-price').textContent = item.price;
+        document.getElementById('td-title').textContent = item.title;
+        document.getElementById('td-desc').textContent = item.desc;
+        document.getElementById('td-calc-link').href = item.calc;
+        document.getElementById('td-ext-link').href = item.url;
+        if (iframe.src !== item.url) {
+          loader.classList.remove('hidden');
+          iframe.src = item.url;
+          clearTimeout(loaderTimer);
+          loaderTimer = setTimeout(() => loader.classList.add('hidden'), 1800);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
