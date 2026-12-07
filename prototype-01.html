@@ -76,6 +76,11 @@
     .project{border:1px solid var(--line);background:#10151b;min-width:0}
     .project-visual{height:300px;position:relative;overflow:hidden;background:linear-gradient(135deg,#283642,#111820)}
     .project-visual.travel{background:linear-gradient(135deg,#343b3c,#171d20)}
+    .project-art{position:absolute;inset:0;overflow:hidden}
+    .project-art:before{content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid rgba(230,238,244,.28);border-radius:50%;right:7%;top:-22%;box-shadow:0 0 0 28px rgba(230,238,244,.035),0 0 0 56px rgba(230,238,244,.025)}
+    .project-art:after{content:"";position:absolute;width:42%;height:130%;right:18%;top:-12%;border:1px solid rgba(230,238,244,.2);transform:rotate(32deg);background:linear-gradient(145deg,rgba(230,238,244,.12),transparent 65%)}
+    .project-visual.travel .project-art:before{width:72%;right:-5%;top:8%;border-radius:0;transform:rotate(-18deg);background:linear-gradient(130deg,rgba(220,210,190,.18),transparent 70%)}
+    .project-visual.travel .project-art:after{width:30%;right:29%;transform:rotate(18deg);border-color:rgba(222,213,196,.24)}
     .project-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,10,13,.4))}
     .project-visual img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72) brightness(.78);transition:transform .7s}
     .project:hover .project-visual img{transform:scale(1.035)}
@@ -188,7 +193,7 @@
           <article class="project">
             <div class="project-visual">
               <span class="visual-label">01 / PRIVATE PRACTICE</span>
-              <img src="https://svetlanasokovikova.ru/" alt="" loading="lazy" onerror="this.style.display='none'">
+              <div class="project-art" aria-hidden="true"></div>
               <div class="visual-bottom"><span>WEB DEVELOPMENT</span><span>LIVE PROJECT ↗</span></div>
             </div>
             <div class="project-info">
@@ -201,7 +206,7 @@
           <article class="project">
             <div class="project-visual travel">
               <span class="visual-label">02 / TRAVEL BUSINESS</span>
-              <img src="https://travel.iv-group.pro/" alt="" loading="lazy" onerror="this.style.display='none'">
+              <div class="project-art" aria-hidden="true"></div>
               <div class="visual-bottom"><span>WEB DEVELOPMENT</span><span>LIVE PROJECT ↗</span></div>
             </div>
             <div class="project-info">
