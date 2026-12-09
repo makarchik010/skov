@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Услуги и калькулятор стоимости — SKOV Technologies (Ижевск)</title>
-  <meta name="description" content="Рассчитайте стоимость сайта для бизнеса под ключ (16 900 ₽) или бота для Telegram и MAX (от 6 900 ₽). 0 ₽/мес за платформу. Ижевск и вся РФ." />
-  <meta name="keywords" content="SKOV Technologies цены, сайт под ключ 16900, Telegram бот, бот для мессенджера MAX" />
+  <meta name="description" content="Специальное предложение −30% до 20 декабря: сайт для бизнеса за 11 830 ₽ (вместо 16 900 ₽) и боты для Telegram и MAX от 4 830 ₽ (вместо 6 900 ₽)." />
+  <meta name="keywords" content="SKOV Technologies цены, сайт под ключ, Telegram бот, бот для мессенджера MAX" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://skovtech.ru/services.html" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="SKOV Technologies" />
   <meta property="og:title" content="Услуги и калькулятор стоимости — SKOV Technologies" />
-  <meta property="og:description" content="Сайт для бизнеса за 16 900 ₽ и боты для Telegram и MAX от 6 900 ₽. 0 ₽/мес за платформу." />
+  <meta property="og:description" content="Предложение −30% до 20 декабря: сайты от 11 830 ₽, боты от 4 830 ₽, 0 ₽/мес за платформу." />
   <meta property="og:url" content="https://skovtech.ru/services.html" />
   <meta property="og:image" content="https://skovtech.ru/logo.png" />
 
@@ -38,14 +38,26 @@
     .opt.is-selected { border-color: rgba(255, 255, 255, 0.6); background: #16161B; }
     .opt.is-selected .dot { background: #FFFFFF; border-color: #FFFFFF; }
     .opt.is-selected .box { background: #FFFFFF; border-color: #FFFFFF; color: #050505; }
-    .btn-main { background: #FFFFFF; color: #050505; font-weight: 600; transition: opacity 0.2s ease; }
-    .btn-main:hover { opacity: 0.9; }
+    .price-old {
+      color: #71717A;
+      text-decoration: line-through;
+      text-decoration-thickness: 1px;
+      text-decoration-color: rgba(161, 161, 170, 0.65);
+    }
+    .offer-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #E4E4E7;
+    }
+    .btn-main { background: #FFFFFF; color: #050505; font-weight: 600; transition: opacity 0.2s ease, transform 0.2s ease; }
+    .btn-main:hover { opacity: 0.92; }
+    .btn-main:active { transform: scale(0.99); }
     .btn-main:disabled { opacity: 0.55; cursor: not-allowed; }
   </style>
 </head>
 <body class="selection:bg-white selection:text-black pb-20 lg:pb-0">
 
-  <header class="sticky top-0 z-40 border-b border-white/[0.08] bg-[#050505]/95">
+  <header class="sticky top-0 z-40 border-b border-white/[0.08] bg-[#050505]/95 backdrop-blur-md">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
       <a href="index.html" class="flex items-center gap-3 shrink-0 min-w-0">
         <img src="logo.png" alt="Логотип SKOV Technologies" class="h-9 w-auto object-contain mix-blend-lighten">
@@ -94,12 +106,18 @@
   <main class="py-14 sm:py-24">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="max-w-2xl mb-12">
-        <p class="text-xs font-semibold tracking-[0.16em] text-zinc-400 uppercase mb-3">
-          Ижевск (возможна личная встреча) • Работаем по всей РФ
-        </p>
+        <div class="flex flex-wrap items-center gap-2.5 mb-3">
+          <span class="text-xs font-semibold tracking-[0.16em] text-zinc-400 uppercase">
+            Ижевск (возможна личная встреча) • Работаем по всей РФ
+          </span>
+          <span class="offer-pill px-3 py-1 rounded-full text-xs font-medium">
+            Предложение −30% действует до 20 декабря
+          </span>
+        </div>
+
         <h1 class="h-title font-bold text-3xl sm:text-5xl leading-[1.1] mb-4">Услуги и калькулятор стоимости</h1>
         <p class="text-base text-zinc-400">
-          В базовый пакет сайта входят адаптив под смартфон, заявки в Telegram и панель управления контентом (0 ₽/мес за платформу). Домен, хостинг, платёжные сервисы и внешние интеграции при необходимости оплачиваются отдельно.
+          До 20 декабря все цены пересчитаны с учётом −30%. В базовый пакет сайта входят адаптив под смартфон, заявки в Telegram и панель управления контентом (0 ₽/мес за платформу). Домен, хостинг и внешние сервисы оплачиваются отдельно.
         </p>
       </div>
 
@@ -108,11 +126,11 @@
           <div class="card rounded-3xl p-6 sm:p-8">
             <div class="flex items-center justify-between mb-5">
               <h2 class="font-bold text-lg text-white">1. Выберите базовое решение</h2>
-              <span class="text-xs text-zinc-500">1 вариант</span>
+              <span class="text-xs text-emerald-400 font-medium">−30% до 20 декабря</span>
             </div>
 
             <div class="space-y-3" id="base-list">
-              <button type="button" data-base="site" data-price="16900" data-days-min="3" data-days-max="4" data-name="Сайт для бизнеса и услуг под ключ" class="opt is-selected w-full text-left p-4 sm:p-5 rounded-2xl flex items-center justify-between gap-4">
+              <button type="button" data-base="site" data-base-price="16900" data-days-min="3" data-days-max="4" data-name="Сайт для бизнеса и услуг под ключ" class="opt is-selected w-full text-left p-4 sm:p-5 rounded-2xl flex items-center justify-between gap-4">
                 <div class="flex items-start gap-3.5">
                   <span class="dot w-4 h-4 rounded-full border-2 border-zinc-500 shrink-0 mt-1"></span>
                   <div>
@@ -121,36 +139,38 @@
                   </div>
                 </div>
                 <div class="text-right shrink-0">
-                  <div class="font-bold text-base text-white whitespace-nowrap">16 900 ₽</div>
+                  <div class="font-bold text-base text-white whitespace-nowrap">11 830 ₽</div>
+                  <div class="price-old text-xs">16 900 ₽</div>
                   <div class="text-[11px] text-zinc-500">3–4 дн.</div>
                 </div>
               </button>
 
-              <button type="button" data-base="bot" data-price="6900" data-days-min="2" data-days-max="3" data-name="Telegram-бот / бот для мессенджера MAX" class="opt w-full text-left p-4 sm:p-5 rounded-2xl flex items-center justify-between gap-4">
+              <button type="button" data-base="bot" data-base-price="6900" data-days-min="2" data-days-max="3" data-name="Telegram-бот / бот для мессенджера MAX" class="opt w-full text-left p-4 sm:p-5 rounded-2xl flex items-center justify-between gap-4">
                 <div class="flex items-start gap-3.5">
                   <span class="dot w-4 h-4 rounded-full border-2 border-zinc-500 shrink-0 mt-1"></span>
                   <div>
                     <div class="font-semibold text-sm sm:text-base text-white">Telegram-бот / бот для мессенджера MAX</div>
-                    <div class="text-xs text-zinc-400 mt-1">Приём заявок, онлайн-запись, прайс-лист 24/7 (цена от 6 900 ₽ ориентировочная для базового сценария)</div>
+                    <div class="text-xs text-zinc-400 mt-1">Приём заявок, онлайн-запись, прайс-лист 24/7 (цена от 4 830 ₽ ориентировочная для базового сценария)</div>
                   </div>
                 </div>
                 <div class="text-right shrink-0">
-                  <div class="font-bold text-base text-white whitespace-nowrap">от 6 900 ₽</div>
+                  <div class="font-bold text-base text-white whitespace-nowrap">от 4 830 ₽</div>
+                  <div class="price-old text-xs">от 6 900 ₽</div>
                   <div class="text-[11px] text-zinc-500">2–3 дн.</div>
                 </div>
               </button>
 
-              <a href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%D0%BB%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0." target="_blank" rel="noopener noreferrer" class="opt w-full text-left p-4 sm:p-5 rounded-2xl flex items-center justify-between gap-4">
+              <a href="https://t.me/skov_tech?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%D0%BB%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%B0%20%D0%B4%D0%BE%2020%20%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F%20(%E2%88%9230%25)." target="_blank" rel="noopener noreferrer" class="opt w-full text-left p-4 sm:p-5 rounded-2xl flex items-center justify-between gap-4">
                 <div class="flex items-start gap-3.5">
                   <span class="w-4 h-4 rounded-full border border-zinc-600 flex items-center justify-center text-[10px] text-zinc-400 shrink-0 mt-1">↗</span>
                   <div>
                     <div class="font-semibold text-sm sm:text-base text-white">Индивидуальные веб-приложения и сложные калькуляторы</div>
-                    <div class="text-xs text-zinc-400 mt-1">Кастомная логика расчётов и интерфейсов — стоимость и срок фиксируются после разбора задачи</div>
+                    <div class="text-xs text-zinc-400 mt-1">Кастомная логика расчётов и интерфейсов — оценка с учётом −30% до 20 декабря</div>
                   </div>
                 </div>
                 <div class="text-right shrink-0">
                   <div class="font-bold text-sm sm:text-base text-white whitespace-nowrap">По оценке задачи</div>
-                  <div class="text-[11px] text-zinc-400">В Telegram →</div>
+                  <div class="text-[11px] text-emerald-400">−30% до 20.12</div>
                 </div>
               </a>
             </div>
@@ -158,65 +178,83 @@
 
           <div class="card rounded-3xl p-6 sm:p-8">
             <div class="flex items-center justify-between mb-5">
-              <h2 class="font-bold text-lg text-white">2. Дополнительные опции (оплачиваются отдельно)</h2>
+              <h2 class="font-bold text-lg text-white">2. Дополнительные опции (также −30% до 20 декабря)</h2>
               <span class="text-xs text-zinc-500">По желанию</span>
             </div>
 
             <div class="space-y-3" id="addon-list">
-              <button type="button" data-addon="reminders" data-price="1500" data-days="1" data-name="Напоминания клиентам перед визитом" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
+              <button type="button" data-addon="reminders" data-base-price="1500" data-days="1" data-name="Напоминания клиентам перед визитом" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
                   <span class="box w-4 h-4 rounded border border-zinc-500 flex items-center justify-center text-[11px] font-bold shrink-0">✓</span>
                   <span class="text-sm text-white">Напоминания клиентам перед визитом (+1 день к сроку)</span>
                 </div>
-                <span class="font-semibold text-sm text-white shrink-0 whitespace-nowrap">+1 500 ₽</span>
+                <div class="text-right shrink-0 whitespace-nowrap">
+                  <span class="font-semibold text-sm text-white">+1 050 ₽</span>
+                  <span class="price-old text-xs ml-1.5">+1 500 ₽</span>
+                </div>
               </button>
 
-              <button type="button" data-addon="payments" data-price="2500" data-days="1" data-name="Подключение приёма онлайн-оплаты (СБП / карты)" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
+              <button type="button" data-addon="payments" data-base-price="2500" data-days="1" data-name="Подключение приёма онлайн-оплаты (СБП / карты)" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
                   <span class="box w-4 h-4 rounded border border-zinc-500 flex items-center justify-center text-[11px] font-bold shrink-0">✓</span>
                   <span class="text-sm text-white">Подключение приёма онлайн-оплаты (+1 день к сроку)</span>
                 </div>
-                <span class="font-semibold text-sm text-white shrink-0 whitespace-nowrap">+2 500 ₽</span>
+                <div class="text-right shrink-0 whitespace-nowrap">
+                  <span class="font-semibold text-sm text-white">+1 750 ₽</span>
+                  <span class="price-old text-xs ml-1.5">+2 500 ₽</span>
+                </div>
               </button>
 
-              <button type="button" data-addon="seo" data-price="1500" data-days="0" data-name="Базовая SEO-разметка и индексация" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
+              <button type="button" data-addon="seo" data-base-price="1500" data-days="0" data-name="Базовая SEO-разметка и индексация" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
                   <span class="box w-4 h-4 rounded border border-zinc-500 flex items-center justify-center text-[11px] font-bold shrink-0">✓</span>
                   <span class="text-sm text-white">Базовая SEO-разметка и подключение счётчиков</span>
                 </div>
-                <span class="font-semibold text-sm text-white shrink-0 whitespace-nowrap">+1 500 ₽</span>
+                <div class="text-right shrink-0 whitespace-nowrap">
+                  <span class="font-semibold text-sm text-white">+1 050 ₽</span>
+                  <span class="price-old text-xs ml-1.5">+1 500 ₽</span>
+                </div>
               </button>
 
-              <button type="button" data-addon="urgent" data-price="3000" data-days="0" data-name="Ускоренный запуск за 48 часов" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
+              <button type="button" data-addon="urgent" data-base-price="3000" data-days="0" data-name="Ускоренный запуск за 48 часов" class="opt w-full text-left p-4 rounded-2xl flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
                   <span class="box w-4 h-4 rounded border border-zinc-500 flex items-center justify-center text-[11px] font-bold shrink-0">✓</span>
                   <span class="text-sm text-zinc-200">Ускоренный запуск за 48 часов (по согласованию ТЗ)</span>
                 </div>
-                <span class="font-semibold text-sm text-white shrink-0 whitespace-nowrap">+3 000 ₽</span>
+                <div class="text-right shrink-0 whitespace-nowrap">
+                  <span class="font-semibold text-sm text-white">+2 100 ₽</span>
+                  <span class="price-old text-xs ml-1.5">+3 000 ₽</span>
+                </div>
               </button>
             </div>
             <p class="text-xs text-zinc-500 mt-4">
-              Условие запуска за 48 часов: приоритетная работа по утверждённому до начала работ ТЗ без сложных кастомных доработок; при подключении опций «Напоминания» или «Онлайн-оплата» без ускорения срок увеличивается на +1 день за каждую выбранную опцию.
+              Специальное предложение −30% действует до 20 декабря. Ускоренный запуск за 48 часов выполняется по приоритету при утверждённом до начала работ ТЗ без сложных кастомных доработок.
             </p>
           </div>
         </div>
 
         <div class="lg:col-span-5 lg:sticky lg:top-28">
           <div class="card rounded-3xl p-6 sm:p-8 border-white/15">
-            <div class="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-4">Предварительный расчёт</div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-semibold uppercase tracking-widest text-zinc-500">Предварительный расчёт</span>
+              <span class="text-xs font-medium text-emerald-400">−30% до 20 декабря</span>
+            </div>
             <div id="receipt-items" class="space-y-2.5 text-sm pb-5 mb-5 border-b border-white/10"></div>
 
-            <div class="flex items-baseline justify-between mb-2">
-              <span class="text-sm text-zinc-400">Итого:</span>
-              <span id="receipt-total" class="font-bold text-3xl text-white whitespace-nowrap">16 900 ₽</span>
+            <div class="flex items-baseline justify-between gap-2 mb-2">
+              <span class="text-sm text-zinc-400">Итого со скидкой 30%:</span>
+              <div class="flex items-baseline gap-2 whitespace-nowrap">
+                <span id="receipt-total-old" class="price-old text-sm">16 900 ₽</span>
+                <span id="receipt-total" class="font-bold text-3xl text-white">11 830 ₽</span>
+              </div>
             </div>
-            <div class="flex items-center justify-between text-xs text-zinc-400 mb-4">
+            <div class="flex items-center justify-between text-xs text-zinc-400 mb-6">
               <span>Ориентировочный срок:</span>
               <span id="receipt-days" class="text-white font-semibold whitespace-nowrap">3–4 раб. дн.</span>
             </div>
 
             <p class="text-xs text-zinc-400 leading-relaxed p-3.5 rounded-xl bg-white/[0.03] border border-white/[0.07] mb-6">
-              Абонентская плата за платформу — <strong class="text-white">0 ₽/мес</strong> при самостоятельном ведении. Домен, хостинг, комиссии платёжных сервисов и сторонние API (если требуются) оплачиваются отдельно.
+              Предложение −30% актуально до 20 декабря. Абонентская плата за платформу — <strong class="text-white">0 ₽/мес</strong> при самостоятельном ведении; домен, хостинг и внешние сервисы оплачиваются отдельно.
             </p>
 
             <form id="order-form" class="space-y-3" novalidate>
@@ -229,7 +267,7 @@
             </form>
 
             <div id="order-ok" class="hidden mt-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-xs text-emerald-300 space-y-2">
-              <div class="font-semibold">Запрос передан. Мы свяжемся с вами для уточнения деталей.</div>
+              <div class="font-semibold">Запрос передан. Зафиксируем условие −30% до 20 декабря и свяжемся с вами.</div>
               <button type="button" id="reset-order-btn" class="underline text-emerald-200 hover:text-white">
                 Отправить ещё один запрос
               </button>
@@ -242,8 +280,11 @@
 
   <div class="lg:hidden fixed bottom-0 inset-x-0 z-30 border-t border-white/15 bg-[#050505]/95 px-4 py-3 flex items-center justify-between gap-3">
     <div class="min-w-0">
-      <div class="text-[11px] text-zinc-400 truncate">Срок • <span id="m-days" class="text-white">3–4 дн.</span></div>
-      <div id="m-total" class="font-bold text-lg text-white whitespace-nowrap">16 900 ₽</div>
+      <div class="text-[11px] text-zinc-400 truncate">−30% до 20.12 • <span id="m-days" class="text-white">3–4 дн.</span></div>
+      <div class="flex items-baseline gap-2 whitespace-nowrap">
+        <span id="m-total" class="font-bold text-lg text-white">11 830 ₽</span>
+        <span id="m-total-old" class="price-old text-xs">16 900 ₽</span>
+      </div>
     </div>
     <a href="#order-form" class="btn-main px-4 py-2.5 rounded-xl text-xs whitespace-nowrap shrink-0">Получить макет ↑</a>
   </div>
@@ -262,7 +303,7 @@
               <div class="text-[10px] font-semibold tracking-[0.26em] text-zinc-400 uppercase mt-1">TECHNOLOGIES</div>
             </div>
           </a>
-          <p class="text-sm text-zinc-400 max-w-sm">Сайты для бизнеса за 16 900 ₽ с панелью управления контентом и боты для Telegram и MAX от 6 900 ₽. 0 ₽/мес за платформу.</p>
+          <p class="text-sm text-zinc-400 max-w-sm">Специальное предложение −30% до 20 декабря: сайты за 11 830 ₽ (вместо 16 900 ₽) и боты от 4 830 ₽ (вместо 6 900 ₽).</p>
           <p class="text-xs font-medium text-zinc-300">Ижевск (возможна личная встреча) • Работаем по всей РФ</p>
         </div>
 
@@ -293,6 +334,7 @@
   <script>
     const GAS_URL = 'https://script.google.com/macros/s/AKfycbwiQ8z36SPiAx9nXrSme8QEuY2A0TMVp40YVno_rr9IfHBHja6LbA73hDrXajrXOM7b9g/exec';
     const IGNORE_KEY = 'skov_ignore';
+    const DISCOUNT_FACTOR = 0.7;
 
     try {
       const params = new URLSearchParams(window.location.search);
@@ -339,36 +381,44 @@
       if (hasMatch) bases.forEach(b => b.classList.toggle('is-selected', b.dataset.base === preset));
     }
 
-    let calc = { base: '', baseKey: 'site', adds: [], total: 16900, daysLabel: '3–4 раб. дн.' };
+    let calc = { base: '', baseKey: 'site', adds: [], total: 11830, originalTotal: 16900, daysLabel: '3–4 раб. дн.' };
     let calcTracked = false;
     let isSubmitting = false;
 
     const fmt = n => Number(n || 0).toLocaleString('ru-RU') + ' ₽';
+    const calcDiscounted = raw => Math.round((Number(raw) || 0) * DISCOUNT_FACTOR);
 
     function render() {
       const sel = document.querySelector('[data-base].is-selected') || bases[0];
       const baseKey = sel.dataset.base;
       const isStartingPrice = baseKey === 'bot';
 
-      let total = Number(sel.dataset.price) || 0;
+      const baseRaw = Number(sel.dataset.basePrice) || 0;
+      const basePromo = calcDiscounted(baseRaw);
+
+      let total = basePromo;
+      let originalTotal = baseRaw;
       let daysMin = Number(sel.dataset.daysMin) || 2;
       let daysMax = Number(sel.dataset.daysMax) || daysMin;
       let urgent = false;
       const adds = [];
 
-      const basePriceText = isStartingPrice ? ('от ' + fmt(total)) : fmt(total);
-      let html = `<div class="flex justify-between gap-2"><span class="text-white">${sel.dataset.name}</span><span class="text-white font-semibold whitespace-nowrap">${basePriceText}</span></div>`;
+      const basePriceText = isStartingPrice ? ('от ' + fmt(basePromo)) : fmt(basePromo);
+      const baseOldText = isStartingPrice ? ('от ' + fmt(baseRaw)) : fmt(baseRaw);
+      let html = `<div class="flex justify-between items-baseline gap-2"><span class="text-white">${sel.dataset.name}</span><span class="text-white font-semibold whitespace-nowrap">${basePriceText} <span class="price-old text-xs font-normal">${baseOldText}</span></span></div>`;
 
       addons.forEach(a => {
         if (a.classList.contains('is-selected')) {
-          const addPrice = Number(a.dataset.price) || 0;
+          const addRaw = Number(a.dataset.basePrice) || 0;
+          const addPromo = calcDiscounted(addRaw);
           const addDays = Number(a.dataset.days) || 0;
-          total += addPrice;
+          total += addPromo;
+          originalTotal += addRaw;
           daysMin += addDays;
           daysMax += addDays;
           if (a.dataset.addon === 'urgent') urgent = true;
-          adds.push(`${a.dataset.name} (+${fmt(addPrice)})`);
-          html += `<div class="flex justify-between gap-2 text-xs text-zinc-400"><span>+ ${a.dataset.name}</span><span class="whitespace-nowrap">+${fmt(addPrice)}</span></div>`;
+          adds.push(`${a.dataset.name} (+${fmt(addPromo)}, до 20.12 −30%)`);
+          html += `<div class="flex justify-between items-baseline gap-2 text-xs text-zinc-400"><span>+ ${a.dataset.name}</span><span class="whitespace-nowrap">+${fmt(addPromo)} <span class="price-old">+${fmt(addRaw)}</span></span></div>`;
         }
       });
 
@@ -377,12 +427,15 @@
         : (daysMin === daysMax ? `${daysMin} раб. дн.` : `${daysMin}–${daysMax} раб. дн.`);
       const dShort = urgent ? '2 дн.' : (daysMin === daysMax ? `${daysMin} дн.` : `${daysMin}–${daysMax} дн.`);
       const totalText = isStartingPrice ? ('от ' + fmt(total)) : fmt(total);
+      const oldTotalText = isStartingPrice ? ('от ' + fmt(originalTotal)) : fmt(originalTotal);
 
-      calc = { base: sel.dataset.name, baseKey, adds, total, daysLabel: dLabel };
+      calc = { base: sel.dataset.name, baseKey, adds, total, originalTotal, daysLabel: dLabel };
       document.getElementById('receipt-items').innerHTML = html;
       document.getElementById('receipt-total').textContent = totalText;
+      document.getElementById('receipt-total-old').textContent = oldTotalText;
       document.getElementById('receipt-days').textContent = dLabel;
       document.getElementById('m-total').textContent = totalText;
+      document.getElementById('m-total-old').textContent = oldTotalText;
       document.getElementById('m-days').textContent = dShort;
     }
 
@@ -439,8 +492,6 @@
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), 8000);
       try {
-        // Для подтверждения доставки без ложного успеха при no-cors проверяем ответ сервера:
-        // если endpoint поддерживает CORS и возвращает JSON/2xx — проверяем ok; если сервер вернул ошибку HTTP — возвращаем ok: false.
         const response = await fetch(GAS_URL, {
           method: 'POST',
           signal: controller.signal,
@@ -449,7 +500,7 @@
         });
         clearTimeout(timer);
         if (!response.ok) {
-          return { ok: false, message: 'Сервер не принял заявку (код ' + response.status + '). Попробуйте ещё раз.' };
+          return { ok: false, message: 'Сервер не принял заявку (код ' + response.status + '). Введённые данные сохранены — попробуйте ещё раз.' };
         }
         return { ok: true };
       } catch (err) {
@@ -459,7 +510,7 @@
           ok: false,
           message: isTimeout
             ? 'Время ожидания ответа сервера истекло. Введённые данные сохранены — попробуйте снова.'
-            : 'Ошибка отправки или блокировка запроса в браузере. Введённые данные сохранены — проверьте соединение и повторите отправку.'
+            : 'Не удалось отправить запрос. Введённые данные сохранены — проверьте связь и повторите отправку.'
         };
       }
     }
@@ -493,18 +544,19 @@
 
       const addStr = calc.adds.length ? calc.adds.join(', ') : 'Без доп. опций';
       const priceOut = calc.baseKey === 'bot' ? 'от ' + fmt(calc.total) : fmt(calc.total);
+      const oldPriceOut = calc.baseKey === 'bot' ? 'от ' + fmt(calc.originalTotal) : fmt(calc.originalTotal);
 
       const result = await submitLeadToServer({
         event: 'lead',
         name: cleanName,
         contact: cleanContact,
-        niche: 'Запрос макета (services.html)',
+        niche: 'Запрос макета (−30% до 20.12)',
         modules: `${calc.base} | ${addStr}`,
         support: '0 ₽/мес за платформу',
         total_price: calc.total,
         monthly_price: 0,
         days: calc.daysLabel,
-        formatted_text: `🔥 ЗАПРОС МАКЕТА | SKOV\n👤 ${cleanName}\n📞 ${cleanContact}\n📦 ${calc.base}\n➕ ${addStr}\n💰 Ориентир: ${priceOut} (${calc.daysLabel})`
+        formatted_text: `🔥 ЗАПРОС МАКЕТА (−30% ДО 20.12) | SKOV\n👤 ${cleanName}\n📞 ${cleanContact}\n📦 ${calc.base}\n➕ ${addStr}\n💰 Со скидкой 30%: ${priceOut} (базово: ${oldPriceOut}, ${calc.daysLabel})`
       });
 
       isSubmitting = false;
