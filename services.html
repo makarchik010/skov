@@ -4,15 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Услуги и калькулятор стоимости — SKOV Technologies (Ижевск)</title>
-  <meta name="description" content="Специальное предложение −30% до 20 декабря: сайт для бизнеса за 11 830 ₽ (вместо 16 900 ₽) и боты для Telegram и MAX от 4 830 ₽ (вместо 6 900 ₽)." />
-  <meta name="keywords" content="SKOV Technologies цены, сайт под ключ, Telegram бот, бот для мессенджера MAX" />
+  <meta name="description" content="Специальное предложение −30% до 20 декабря: сайт для бизнеса под ключ за 11 830 ₽ (вместо 16 900 ₽), боты для Telegram и MAX от 4 830 ₽ (вместо 6 900 ₽), веб-приложения и калькуляторы." />
+  <meta name="keywords" content="разработка сайтов для бизнеса, сайт под ключ, заказать сайт для компании, разработка Telegram-ботов, создание ботов MAX, автоматизация бизнеса, разработка веб-приложений, разработка онлайн-калькуляторов" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://skovtech.ru/services.html" />
 
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
   <meta property="og:site_name" content="SKOV Technologies" />
   <meta property="og:title" content="Услуги и калькулятор стоимости — SKOV Technologies" />
-  <meta property="og:description" content="Предложение −30% до 20 декабря: сайты от 11 830 ₽, боты от 4 830 ₽, 0 ₽/мес за платформу." />
+  <meta property="og:description" content="Сайты от 11 830 ₽, боты для Telegram и MAX от 4 830 ₽ до 20 декабря (−30%). 0 ₽/мес за платформу." />
   <meta property="og:url" content="https://skovtech.ru/services.html" />
   <meta property="og:image" content="https://skovtech.ru/logo.png" />
 
@@ -20,7 +21,77 @@
   <link rel="shortcut icon" type="image/png" href="logo.png" />
   <link rel="apple-touch-icon" href="logo.png" />
 
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin />
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://skovtech.ru/services.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://skovtech.ru/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Услуги и цены",
+            "item": "https://skovtech.ru/services.html"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://skovtech.ru/services.html#site-service",
+        "name": "Сайт для бизнеса и услуг под ключ",
+        "serviceType": "Разработка сайтов для бизнеса под ключ",
+        "provider": {
+          "@id": "https://skovtech.ru/#organization"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Ижевск" },
+          { "@type": "AdministrativeArea", "name": "Удмуртская Республика" },
+          { "@type": "Country", "name": "Россия" }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "11830",
+          "priceCurrency": "RUB",
+          "priceValidUntil": "2026-12-20",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://skovtech.ru/services.html#bot-service",
+        "name": "Telegram-бот / бот для мессенджера MAX",
+        "serviceType": "Разработка Telegram-ботов и ботов для MAX",
+        "provider": {
+          "@id": "https://skovtech.ru/#organization"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Ижевск" },
+          { "@type": "AdministrativeArea", "name": "Удмуртская Республика" },
+          { "@type": "Country", "name": "Россия" }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "4830",
+          "priceCurrency": "RUB",
+          "priceValidUntil": "2026-12-20",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    ]
+  }
+  </script>
+
   <style>
     body {
       background: #050505;
@@ -46,7 +117,7 @@
     }
     .offer-pill {
       background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       color: #E4E4E7;
     }
     .btn-main { background: #FFFFFF; color: #050505; font-weight: 600; transition: opacity 0.2s ease, transform 0.2s ease; }
@@ -60,11 +131,11 @@
   <header class="sticky top-0 z-40 border-b border-white/[0.08] bg-[#050505]/95 backdrop-blur-md">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
       <a href="index.html" class="flex items-center gap-3 shrink-0 min-w-0">
-        <img src="logo.png" alt="Логотип SKOV Technologies" class="h-9 w-auto object-contain mix-blend-lighten">
+        <img src="logo.png" alt="Логотип SKOV Technologies" width="36" height="36" class="h-9 w-auto object-contain mix-blend-lighten">
         <div class="leading-none">
           <div class="flex items-center gap-1.5 font-bold text-lg sm:text-xl tracking-wider text-white">
             <span>SKOV</span>
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>
           </div>
           <div class="text-[10px] font-semibold tracking-[0.26em] text-zinc-400 uppercase mt-1">TECHNOLOGIES</div>
         </div>
@@ -72,10 +143,9 @@
 
       <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400" aria-label="Основная навигация">
         <a href="index.html" class="hover:text-white">Главная</a>
-        <a href="index.html#live-projects" class="hover:text-white">Кейсы</a>
+        <a href="cases.html" class="hover:text-white">Кейсы</a>
         <a href="services.html" class="text-white font-medium">Услуги и цены</a>
-        <a href="index.html#comparison" class="hover:text-white">Сравнение</a>
-        <a href="index.html#contacts" class="hover:text-white">Контакты</a>
+        <a href="about.html" class="hover:text-white">О студии</a>
       </nav>
 
       <div class="flex items-center gap-2.5 sm:gap-4 shrink-0">
@@ -89,12 +159,11 @@
 
     <div id="mobile-nav" class="hidden md:hidden border-t border-white/[0.08] bg-[#09090B] px-4 py-4 space-y-2 text-sm">
       <a href="index.html" class="block py-2 text-zinc-400 hover:text-white">Главная</a>
-      <a href="index.html#live-projects" class="block py-2 text-zinc-400 hover:text-white">Реальные проекты</a>
+      <a href="cases.html" class="block py-2 text-zinc-400 hover:text-white">Кейсы</a>
       <a href="services.html" class="block py-2 text-white font-medium">Услуги и цены</a>
-      <a href="index.html#comparison" class="block py-2 text-zinc-400 hover:text-white">Свой сайт vs Конструктор</a>
-      <a href="index.html#contacts" class="block py-2 text-zinc-400 hover:text-white">Контакты</a>
+      <a href="about.html" class="block py-2 text-zinc-400 hover:text-white">О студии</a>
       <div class="pt-3 border-t border-white/10 space-y-2 text-xs">
-        <div class="text-zinc-300">Ижевск (возможна личная встреча) • Работаем по всей РФ</div>
+        <div class="text-zinc-300">Ижевск, Удмуртия (возможна личная встреча) • Работаем по всей РФ</div>
         <div class="flex items-center justify-between gap-2 pt-1">
           <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="text-white font-semibold">@skov_tech</a>
           <a href="tel:+79124446783" class="text-zinc-300 whitespace-nowrap">+7 (912) 444-67-83</a>
@@ -105,10 +174,16 @@
 
   <main class="py-14 sm:py-24">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <nav class="text-xs text-zinc-500 mb-6" aria-label="Хлебные крошки">
+        <a href="index.html" class="hover:text-zinc-300">Главная</a>
+        <span class="mx-2">/</span>
+        <span class="text-zinc-300">Услуги и цены</span>
+      </nav>
+
       <div class="max-w-2xl mb-12">
         <div class="flex flex-wrap items-center gap-2.5 mb-3">
           <span class="text-xs font-semibold tracking-[0.16em] text-zinc-400 uppercase">
-            Ижевск (возможна личная встреча) • Работаем по всей РФ
+            Ижевск, Удмуртия (возможна личная встреча) • Работаем по всей РФ
           </span>
           <span class="offer-pill px-3 py-1 rounded-full text-xs font-medium">
             Предложение −30% действует до 20 декабря
@@ -126,7 +201,7 @@
           <div class="card rounded-3xl p-6 sm:p-8">
             <div class="flex items-center justify-between mb-5">
               <h2 class="font-bold text-lg text-white">1. Выберите базовое решение</h2>
-              <span class="text-xs text-emerald-400 font-medium">−30% до 20 декабря</span>
+              <span class="text-xs text-zinc-300 font-medium">−30% до 20 декабря</span>
             </div>
 
             <div class="space-y-3" id="base-list">
@@ -170,7 +245,7 @@
                 </div>
                 <div class="text-right shrink-0">
                   <div class="font-bold text-sm sm:text-base text-white whitespace-nowrap">По оценке задачи</div>
-                  <div class="text-[11px] text-emerald-400">−30% до 20.12</div>
+                  <div class="text-[11px] text-zinc-300">−30% до 20.12</div>
                 </div>
               </a>
             </div>
@@ -237,7 +312,7 @@
           <div class="card rounded-3xl p-6 sm:p-8 border-white/15">
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="text-xs font-semibold uppercase tracking-widest text-zinc-500">Предварительный расчёт</span>
-              <span class="text-xs font-medium text-emerald-400">−30% до 20 декабря</span>
+              <span class="text-xs font-medium text-zinc-300">−30% до 20 декабря</span>
             </div>
             <div id="receipt-items" class="space-y-2.5 text-sm pb-5 mb-5 border-b border-white/10"></div>
 
@@ -266,9 +341,9 @@
               </button>
             </form>
 
-            <div id="order-ok" class="hidden mt-4 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-xs text-emerald-300 space-y-2">
-              <div class="font-semibold">Запрос передан. Зафиксируем условие −30% до 20 декабря и свяжемся с вами.</div>
-              <button type="button" id="reset-order-btn" class="underline text-emerald-200 hover:text-white">
+            <div id="order-ok" class="hidden mt-4 p-4 rounded-xl bg-white/[0.04] border border-white/20 text-xs text-zinc-200 space-y-2">
+              <div class="font-semibold text-white">Запрос передан. Зафиксируем условие −30% до 20 декабря и свяжемся с вами.</div>
+              <button type="button" id="reset-order-btn" class="underline text-zinc-300 hover:text-white">
                 Отправить ещё один запрос
               </button>
             </div>
@@ -294,39 +369,38 @@
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08]">
         <div class="md:col-span-5 space-y-3">
           <a href="index.html" class="inline-flex items-center gap-3">
-            <img src="logo.png" alt="Логотип SKOV Technologies" class="h-10 w-auto object-contain mix-blend-lighten">
+            <img src="logo.png" alt="Логотип SKOV Technologies" width="40" height="40" class="h-10 w-auto object-contain mix-blend-lighten">
             <div class="leading-none">
               <div class="flex items-center gap-1.5 font-bold text-xl tracking-wider text-white">
                 <span>SKOV</span>
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-zinc-300"></span>
               </div>
               <div class="text-[10px] font-semibold tracking-[0.26em] text-zinc-400 uppercase mt-1">TECHNOLOGIES</div>
             </div>
           </a>
           <p class="text-sm text-zinc-400 max-w-sm">Специальное предложение −30% до 20 декабря: сайты за 11 830 ₽ (вместо 16 900 ₽) и боты от 4 830 ₽ (вместо 6 900 ₽).</p>
-          <p class="text-xs font-medium text-zinc-300">Ижевск (возможна личная встреча) • Работаем по всей РФ</p>
+          <p class="text-xs font-medium text-zinc-300">Ижевск, Удмуртия (возможна личная встреча) • Работаем по всей РФ</p>
         </div>
 
         <div class="md:col-span-3 space-y-2.5 text-sm text-zinc-400">
           <div class="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-3">Разделы</div>
           <a href="index.html" class="block hover:text-white">Главная</a>
-          <a href="index.html#live-projects" class="block hover:text-white">Реальные проекты</a>
+          <a href="cases.html" class="block hover:text-white">Кейсы</a>
           <a href="services.html" class="block text-white">Услуги и цены</a>
-          <a href="index.html#comparison" class="block hover:text-white">Свой сайт vs Конструктор</a>
-          <a href="index.html#contacts" class="block hover:text-white">Контакты</a>
+          <a href="about.html" class="block hover:text-white">О студии</a>
         </div>
 
         <div class="md:col-span-4 space-y-3">
           <div class="text-xs font-semibold uppercase tracking-widest text-zinc-500">Связь</div>
           <a href="tel:+79124446783" class="block font-bold text-lg text-white whitespace-nowrap">+7 (912) 444-67-83</a>
           <a href="https://t.me/skov_tech" target="_blank" rel="noopener noreferrer" class="btn-main inline-block px-5 py-3 rounded-xl text-xs sm:text-sm whitespace-nowrap">Написать в Telegram (@skov_tech)</a>
-          <p class="text-xs text-zinc-500">Ижевск (возможна личная встреча) • Работаем по всей РФ</p>
+          <p class="text-xs text-zinc-500">Ижевск, Удмуртия (возможна личная встреча) • Работаем по всей РФ</p>
         </div>
       </div>
 
       <div class="pt-8 flex flex-col sm:flex-row justify-between gap-2 text-xs text-zinc-500">
         <p>© 2026 SKOV TECHNOLOGIES. Все права защищены.</p>
-        <p>Ижевск (возможна личная встреча) • Работаем по всей РФ</p>
+        <p>Ижевск, Удмуртия • Работаем по всей РФ</p>
       </div>
     </div>
   </footer>
